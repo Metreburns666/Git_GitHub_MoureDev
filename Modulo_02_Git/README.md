@@ -1,0 +1,33 @@
+# Módulo 02 — Git
+
+Progreso: 8/24 (33,33 %).
+
+## Clases completadas
+
+- [Clase 02 — Introducción a Git](Clase_02_Introduccion_A_Git/README.md) — Completada
+- [Clase 03 — Historia de Git](Clase_03_Historia_De_Git/README.md) — Completada
+- [Clase 04 — Instalación de Git](Clase_04_Instalacion_De_Git/README.md) — Completada
+- [Clase 05 — Comandos básicos de la terminal](Clase_05_Comandos_Basicos_De_La_Terminal/README.md) — Completada
+- [Clase 06 — Configuración de Git](Clase_06_Configuracion_De_Git/README.md) — Completada
+- [Clase 07 — git init](Clase_07_Git_Init/README.md) — Completada
+- [Clase 08 — Ramas en Git](Clase_08_Ramas_En_Git/README.md) — Completada
+- [Clase 09 — git add y git commit](Clase_09_Git_Add_Y_Git_Commit/README.md) — Completada
+
+## Clases pendientes
+
+- - Clase 10 — git log y git status.
+- - Clase 11 — git checkout y git reset.
+- - Clase 12 — git alias.
+- - Clase 13 — Test de conocimientos: Git (parte 1).
+- - Clase 14 — Fichero .gitignore.
+- - Clase 15 — git diff.
+- - Clase 16 — Desplazamiento en una rama.
+- - Clase 17 — git reset --hard y git reflog.
+- - Clase 18 — git tag.
+- - Clase 19 — git branch y git switch.
+- - Clase 20 — git merge.
+- - Clase 21 — Resolución de conflictos en Git.
+- - Clase 22 — git stash.
+- - Clase 23 — Reintegración de ramas en Git.
+- - Clase 24 — Eliminación de ramas en Git.
+- - Clase 25 — Test de conocimientos: Git (parte 2).

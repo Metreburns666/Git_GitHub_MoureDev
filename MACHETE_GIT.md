@@ -1,0 +1,86 @@
+# Machete acumulativo de comandos
+
+### Clase 04
+
+- `git`
+- `git --version`
+- `git -v`
+- `git --help`
+- `git -h`
+- `command -v git`
+- `gh --version`
+- `command -v gh`
+- `bash --version`
+
+### Clase 05
+
+- `ls`
+- `cd`
+- `cd ..`
+- `pwd`
+- `mkdir`
+- `touch`
+- `rm`
+- `cp`
+- `mv`
+- `rm -r`
+- `code .`
+
+### Clase 06
+
+Comandos oficiales:
+
+- `git config`
+- `git config --global user.name "nombre"`
+- `git config --global user.email "email"`
+
+Comandos complementarios ejecutados:
+
+- `git config --global user.name`
+- `git config --global user.email`
+- `git config --global --show-origin --get user.name`
+- `git config --global --show-origin --get user.email`
+- `cat ~/.gitconfig`
+
+Los comandos de asignación no fueron ejecutados porque la configuración ya era correcta.
+
+### Clase 07
+
+Comando oficial estudiado y ejecutado:
+
+- `git init`: inicializar un repositorio Git local.
+
+Comandos complementarios ejecutados:
+
+- `touch hellogit.py`: crear el archivo Python.
+- `ls -la`: listar archivos, incluidos los ocultos.
+- `cat hellogit.py`: mostrar el contenido del archivo.
+- `git status`: consultar el estado del repositorio.
+- `history`: consultar el historial de comandos.
+- `clear`: limpiar la terminal.
+
+### Clase 08
+
+Comandos oficiales:
+
+- `git config --global init.defaultBranch main`: establecer el nombre predeterminado de la rama inicial de nuevos repositorios.
+- `git branch -m main`: renombrar la rama actual a `main`.
+
+Comando demostrado por el profesor:
+
+- `git branch -m main`.
+
+Comandos ejecutados por nosotros:
+
+- Ninguno, porque la configuración y la rama inicial ya eran correctas.
+
+Conservar siempre la distinción entre comandos estudiados, demostrados y realmente ejecutados.
+
+### Clase 09
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git status` | Consultar estado | Sí |
+| `git add <archivo>` | Preparar un archivo | Sí (`hellogit.py`) |
+| `git add .` | Preparar cambios del directorio actual y descendientes | No |
+| `git commit -m "<mensaje>"` | Registrar cambios preparados | Sí |
