@@ -291,3 +291,34 @@ git tree
 - Cada rama puede avanzar mediante commits independientes.
 - Se recomienda switch para cambiar entre ramas.
 - Es recomendable registrar los cambios antes de cambiar de rama.
+
+### Clase 20 — Git merge
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git merge <nombre_rama>` | Fusionar una rama con la rama activa | Sí |
+| `git merge main` | Integrar main en la rama activa login | Sí |
+| `git log` | Consultar el historial y el commit de fusión | Sí |
+| `git tree` | Visualizar la fusión de historiales | Sí |
+| `git status` | Verificar el estado del repositorio | Sí |
+
+Secuencia practicada desde login:
+
+```bash
+git tree
+git merge main
+git log
+git tree
+git status
+```
+
+- La rama activa es la rama de destino.
+- La rama indicada es la rama de origen.
+- En esta práctica main se fusionó dentro de login.
+- La estrategia utilizada fue ort.
+- Se creó el commit de fusión 7b4bda0.
+- El commit de fusión tiene dos padres: 82e7de3 y 18d9ff4.
+- La rama main permaneció en 18d9ff4.
+- No todas las fusiones generan un nuevo commit.
+- No se produjeron conflictos.
+- El working tree quedó limpio.
