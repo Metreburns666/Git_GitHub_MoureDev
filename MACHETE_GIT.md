@@ -232,3 +232,29 @@ git checkout 74485a7
 git checkout main
 git reset --hard 74485a7
 ```
+
+### Clase 18 — Git tag
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git tag` | Listar etiquetas | Sí |
+| `git tag <nombre_tag>` | Etiquetar el commit actual | Sí |
+| `git tag <nombre_tag> <hash_commit>` | Etiquetar un commit específico | No |
+| `git show <nombre_tag>` | Consultar el commit etiquetado | No |
+| `git checkout <nombre_tag>` | Desplazarse a una etiqueta | Sí, mediante tags/ |
+| `git tag -d <nombre_tag>` | Eliminar una etiqueta local | No |
+
+Secuencia practicada:
+
+```bash
+git tag cuarto_commit
+git tag
+git checkout tags/cuarto_commit
+git checkout main
+```
+
+- Las etiquetas identifican puntos específicos del historial.
+- No avanzan automáticamente con la rama.
+- Checkout de una etiqueta deja HEAD separado.
+- Eliminar una etiqueta no elimina directamente el commit.
+- Los comandos tag y tags no sustituyen a git tag.
