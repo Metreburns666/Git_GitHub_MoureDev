@@ -105,3 +105,26 @@ Conceptos importantes:
 
 Un archivo rastreado y modificado no pasa automáticamente
 al área de preparación.
+
+### Clase 11 — git checkout y git reset
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git checkout <archivo>` | Restaurar desde el índice | Sí |
+| `git reset` | Restablecer el índice a HEAD | Sí |
+| `git log --graph` | Historial gráfico | Sí |
+| `git log --pretty=oneline` | Un commit por línea | En combinación |
+| `git log --decorate` | Mostrar referencias | En combinación |
+| `git log --graph --pretty=oneline --decorate` | Combinación oficial | No exactamente |
+| `git log --graph --decorate --all --oneline` | Historial gráfico compacto | Sí |
+
+Git reset sin argumentos conserva las modificaciones
+del directorio de trabajo.
+
+Checkout puede descartar cambios no preparados.
+
+Comando práctico para visualizar el historial:
+
+```bash
+git log --graph --decorate --all --oneline
+```
