@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 10/24 (41,67 %).
+Progreso: 11/24 (45,83 %).
 
 ## Clases completadas
 
@@ -16,9 +16,10 @@ Progreso: 10/24 (41,67 %).
 
 - [Clase 11 — git checkout y git reset](Clase_11_Git_Checkout_Y_Git_Reset/README.md) — Completada
 
+- [Clase 12 — git alias](Clase_12_Git_Alias/README.md) — Completada
+
 ## Clases pendientes
 
-- - Clase 12 — git alias.
 - - Clase 13 — Test de conocimientos: Git (parte 1).
 - - Clase 14 — Fichero .gitignore.
 - - Clase 15 — git diff.

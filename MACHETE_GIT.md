@@ -128,3 +128,26 @@ Comando práctico para visualizar el historial:
 ```bash
 git log --graph --decorate --all --oneline
 ```
+
+### Clase 12 — git alias
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git config` | Gestionar configuración | Estudiado |
+| `git config --global alias.tree "log --graph --decorate --all --oneline"` | Crear alias global | Sí |
+| `git tree` | Mostrar historial gráfico | Sí |
+
+Alias configurado:
+
+```bash
+git config --global alias.tree "log --graph --decorate --all --oneline"
+```
+
+A partir de ahora podemos utilizar:
+
+```bash
+git tree
+```
+
+El alias está disponible en todos los repositorios
+Git del usuario.
