@@ -5,7 +5,7 @@ Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 - Inicio: 10/12/2026.
 - Clases completadas: 14/64.
 - Progreso: 21,88 %.
-- Clases restantes: 52.
+- Clases restantes: 50.
 - Módulos completados: 1/6.
 
 ## Temario y progreso

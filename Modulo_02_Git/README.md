@@ -4,6 +4,8 @@ Progreso: 13/24 (54,17 %).
 
 ## Clases completadas
 
+- [Clase 14 — Fichero .gitignore](Clase_14_Fichero_Gitignore/README.md)
+
 - [Clase 02 — Introducción a Git](Clase_02_Introduccion_A_Git/README.md) — Completada
 - [Clase 03 — Historia de Git](Clase_03_Historia_De_Git/README.md) — Completada
 - [Clase 04 — Instalación de Git](Clase_04_Instalacion_De_Git/README.md) — Completada
