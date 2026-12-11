@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 17/24 (70,83 %).
+Progreso: 18/24 (75 %).
 
 ## Clases completadas
 
@@ -24,10 +24,10 @@ Progreso: 17/24 (70,83 %).
 - [Clase 16 — Desplazamiento en una rama](Clase_16_Desplazamiento_En_Una_Rama/README.md) — Completada
 - [Clase 17 — Git reset --hard y Git reflog](Clase_17_Git_Reset_Hard_Y_Git_Reflog/README.md) — Completada
 - [Clase 18 — Git tag](Clase_18_Git_Tag/README.md) — Completada
+- [Clase 19 — Git branch y Git switch](Clase_19_Git_Branch_Y_Git_Switch/README.md) — Completada
 
 ## Clases pendientes
 
-- - Clase 19 — git branch y git switch.
 - - Clase 20 — git merge.
 - - Clase 21 — Resolución de conflictos en Git.
 - - Clase 22 — git stash.

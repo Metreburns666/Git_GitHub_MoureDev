@@ -258,3 +258,36 @@ git checkout main
 - Checkout de una etiqueta deja HEAD separado.
 - Eliminar una etiqueta no elimina directamente el commit.
 - Los comandos tag y tags no sustituyen a git tag.
+
+### Clase 19 — Git branch y Git switch
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git branch` | Listar ramas | No |
+| `git branch <nombre_rama>` | Crear una rama | Sí |
+| `git switch <nombre_rama>` | Cambiar de rama | Sí |
+| `git checkout -b <nombre_rama>` | Crear y cambiar de rama | No |
+| `git switch -c <nombre_rama>` | Crear y cambiar de rama | No |
+| `git tree` | Visualizar ramas e historial | Sí |
+
+Secuencia practicada:
+
+```bash
+git branch login
+git switch login
+touch login.py
+git add .
+git commit -m "Login"
+git switch main
+git add .
+git commit -m "Git 3 v2"
+git switch login
+git tree
+```
+
+- Crear una rama no cambia automáticamente HEAD.
+- Git switch permite desplazarse entre ramas.
+- Git switch -c crea una rama y cambia a ella.
+- Cada rama puede avanzar mediante commits independientes.
+- Se recomienda switch para cambiar entre ramas.
+- Es recomendable registrar los cambios antes de cambiar de rama.
