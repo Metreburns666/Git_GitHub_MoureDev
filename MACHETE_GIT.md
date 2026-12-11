@@ -84,3 +84,24 @@ Conservar siempre la distinción entre comandos estudiados, demostrados y realme
 | `git add <archivo>` | Preparar un archivo | Sí (`hellogit.py`) |
 | `git add .` | Preparar cambios del directorio actual y descendientes | No |
 | `git commit -m "<mensaje>"` | Registrar cambios preparados | Sí |
+
+### Clase 10 — git log y git status
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git log` | Consultar el historial de commits | Sí |
+| `git status` | Consultar el estado actual del repositorio | Sí |
+| `git add hellogit2.py` | Preparar el segundo archivo Python | Sí |
+| `git commit -m "Este es mi segundo commit"` | Registrar el segundo commit | Sí |
+
+Conceptos importantes:
+
+- HEAD: referencia a la posición actual del historial.
+- Hash: identificador de un commit.
+- Untracked: archivo no rastreado.
+- Unstaged: cambio no preparado.
+- Staged: cambio preparado para el próximo commit.
+- Working tree clean: directorio de trabajo sin cambios pendientes.
+
+Un archivo rastreado y modificado no pasa automáticamente
+al área de preparación.

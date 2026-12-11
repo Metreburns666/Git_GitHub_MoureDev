@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 8/24 (33,33 %).
+Progreso: 9/24 (37,50 %).
 
 ## Clases completadas
 
@@ -12,10 +12,10 @@ Progreso: 8/24 (33,33 %).
 - [Clase 07 — git init](Clase_07_Git_Init/README.md) — Completada
 - [Clase 08 — Ramas en Git](Clase_08_Ramas_En_Git/README.md) — Completada
 - [Clase 09 — git add y git commit](Clase_09_Git_Add_Y_Git_Commit/README.md) — Completada
+- [Clase 10 — git log y git status](Clase_10_Git_Log_Y_Git_Status/README.md) — Completada
 
 ## Clases pendientes
 
-- - Clase 10 — git log y git status.
 - - Clase 11 — git checkout y git reset.
 - - Clase 12 — git alias.
 - - Clase 13 — Test de conocimientos: Git (parte 1).
