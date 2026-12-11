@@ -419,3 +419,44 @@ git stash drop
 - Clear elimina todas las entradas.
 - La recuperación de entradas eliminadas no está garantizada.
 - El nuevo commit de login fue ec2f25f, Login v2.
+
+### Clase 23 — Reintegración de ramas en Git
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git switch <rama>` | Cambiar a la rama de destino | Sí |
+| `git diff <rama>` | Comparar diferencias con la rama indicada | Sí |
+| `git merge <rama>` | Reintegrar una rama dentro de la rama activa | Sí |
+| `git status` | Verificar el estado del repositorio | Sí |
+| `git checkout main` | Cambiar a main | Sí |
+| `git checkout login.py` | Restaurar el archivo desde el índice | Sí |
+| `git tree` | Visualizar el historial y las referencias | Sí |
+
+Secuencia practicada:
+
+```bash
+git switch main
+git switch login
+git status
+git switch main
+git diff login
+git merge login
+git status
+git checkout main
+git status
+git checkout login.py
+git status
+git tree
+```
+
+- La rama activa es el destino de la reintegración.
+- Git diff permite comparar antes de fusionar.
+- El sentido del diff determina las adiciones y eliminaciones.
+- Git merge login reintegró login dentro de main.
+- La fusión fue Fast-forward.
+- Main avanzó desde e77b021 hasta ec2f25f.
+- No se creó un nuevo commit de fusión.
+- No se produjeron conflictos.
+- Main y login apuntan al mismo commit.
+- Fusionar una rama no elimina su referencia.
+- El working tree terminó limpio.

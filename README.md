@@ -3,9 +3,9 @@
 Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 
 - Inicio: 10/12/2026.
-- Clases completadas: 22/64.
-- Progreso: 34,38 %.
-- Clases restantes: 42.
+- Clases completadas: 23/64.
+- Progreso: 35,94 %.
+- Clases restantes: 41.
 - Módulos completados: 1/6.
 
 ## Temario y progreso
@@ -13,7 +13,7 @@ Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 | Módulo | Clases | Progreso |
 |---|---:|---:|
 | [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
-| [02 — Git](Modulo_02_Git/README.md) | 21/24 | 87,50 % |
+| [02 — Git](Modulo_02_Git/README.md) | 22/24 | 91,67 % |
 | 03 — GitHub | 0/19 | 0 % |
 | 04 — Extras | 0/8 | 0 % |
 | 05 — GitHub Actions | 0/7 | 0 % |
@@ -36,4 +36,4 @@ Este repositorio contiene documentación personal; las prácticas se mantienen s
 - Libro Git y GitHub desde cero, segunda edición, y guía rápida Markdown.
 - [Machete acumulativo](MACHETE_GIT.md)
 
-Próxima clase: 23 — Reintegración de ramas en Git.
+Próxima clase: 24 — Eliminación de ramas en Git.
