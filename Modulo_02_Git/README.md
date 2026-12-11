@@ -1,6 +1,10 @@
 # Módulo 02 — Git
 
-Progreso: 23/24 (95,83 %).
+Progreso: 24/24 (100 %).
+
+Estado: Finalizado.
+
+Fecha de finalización: 11/12/2026.
 
 ## Clases completadas
 
@@ -31,12 +35,37 @@ Progreso: 23/24 (95,83 %).
 - [Clase 23 — Reintegración de ramas en Git](Clase_23_Reintegracion_De_Ramas_En_Git/README.md) — Completada
 - [Clase 24 — Eliminación de ramas en Git](Clase_24_Eliminacion_De_Ramas_En_Git/README.md) — Completada
 
+- [Clase 25 — Test de conocimientos: Git (parte 2)](Clase_25_Test_De_Conocimientos_Git_Parte_2/README.md) — Completada
+
 ## Clases pendientes
 
-- Clase 25 — Test de conocimientos: Git (parte 2).
+Ninguna.
 
 ## Clase 13 — Test de conocimientos: Git (parte 1)
 
 - Estado: Completada y aprobada.
 - Resultado: 10/10 (100 %).
 - [Documentación de la clase](Clase_13_Test_De_Conocimientos_Git_Parte_1/README.md)
+
+## Clase 25 — Test de conocimientos: Git (parte 2)
+
+- Estado: Completada y aprobada.
+- Resultado: 10/10 (100 %).
+- Puntuación mínima requerida: 80 %.
+- [Documentación de la clase](Clase_25_Test_De_Conocimientos_Git_Parte_2/README.md)
+
+## Cierre del módulo
+
+| Evaluación | Resultado |
+|---|---|
+| Test oficial parte 1 | 10/10 (100 %) |
+| Test oficial parte 2 | 10/10 (100 %) |
+| Resultado acumulado | 20/20 (100 %) |
+
+- Clases completadas: 24/24.
+- Clases restantes: 0.
+- Progreso: 100 %.
+- Estado: Finalizado.
+- Fecha: 11/12/2026.
+
+Siguiente módulo: 03 — GitHub.

@@ -503,3 +503,33 @@ git switch login
 - Git switch login devolvió fatal: invalid reference: login.
 - La rama login no fue recreada.
 - HEAD terminó asociado a main.
+
+### Clase 25 — Test de conocimientos: Git (parte 2)
+
+| Concepto | Función |
+|---|---|
+| `.gitignore` | Excluir archivos no rastreados mediante patrones |
+| `git checkout` | Cambiar de rama o restaurar archivos |
+| `git reset --hard` | Restablecer el índice y los archivos rastreados |
+| `git reflog` | Consultar movimientos locales de referencias |
+| `git tag <nombre>` | Crear una etiqueta |
+| `git branch` | Listar ramas locales |
+| `git branch -a` | Listar ramas locales y referencias de seguimiento remoto |
+| `git switch <rama>` | Cambiar de rama |
+| `git merge <rama>` | Integrar una rama en la rama activa |
+| `git diff` | Consultar diferencias no preparadas |
+| `git stash` | Guardar temporalmente cambios |
+
+- Test oficial aprobado: 10/10 (100 %).
+- Puntuación mínima requerida: 80 %.
+- Sin respuestas incorrectas.
+- No se realizaron prácticas adicionales.
+
+### Cierre del Módulo 02 — Git
+
+- Fecha de finalización: 11/12/2026.
+- Clases completadas: 24/24 (100 %).
+- Primer test oficial: 10/10 (100 %).
+- Segundo test oficial: 10/10 (100 %).
+- Resultado acumulado: 20/20 (100 %).
+- Siguiente módulo: 03 — GitHub.
