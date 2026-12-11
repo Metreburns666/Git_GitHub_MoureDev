@@ -185,3 +185,22 @@ deja de rastrear automáticamente archivos ya versionados.
 - `-`: línea eliminada.
 - `+`: línea añadida.
 - Git diff permite revisar cambios sin modificar el repositorio.
+
+### Clase 16 — Desplazamiento en una rama
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git checkout <hash>` | Desplazarse a un commit | Sí |
+| `git checkout HEAD -- .` | Restaurar archivos rastreados desde HEAD | No |
+| `git checkout <archivo>` | Restaurar un archivo desde el índice | Sí |
+| `git checkout HEAD` | Posicionarse en el commit actual | Sí |
+| `git log` | Consultar historial desde HEAD | Sí |
+| `git tree` | Visualizar historial y referencias | Sí |
+| `git status` | Consultar estado del repositorio | Sí |
+
+- Detached HEAD: HEAD apunta directamente a un commit.
+- Desplazarse mediante hashes no modifica el historial.
+- Git protege cambios locales ante posibles sobrescrituras.
+- Checkout HEAD -- . puede descartar cambios preparados
+  y no preparados.
+- Posicionarse en el último commit no implica regresar a main.
