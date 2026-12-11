@@ -322,3 +322,56 @@ git status
 - No todas las fusiones generan un nuevo commit.
 - No se produjeron conflictos.
 - El working tree quedó limpio.
+
+### Clase 21 — Resolución de conflictos en Git
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git diff` | Consultar diferencias | No |
+| `git merge main` | Fusionar main dentro de login | Sí |
+| `git checkout --ours <archivo>` | Conservar la versión actual | No |
+| `git checkout --theirs <archivo>` | Conservar la versión entrante | No |
+| `git add .` | Preparar cambios y marcar la resolución | Sí |
+| `git commit -m "<mensaje>"` | Confirmar la resolución | Sí |
+| `git status` | Verificar el estado final | Sí |
+
+Marcadores de conflicto:
+
+```text
+    <<<<<<< HEAD
+Versión actual
+    =======
+Versión entrante
+    >>>>>>> nombre_rama
+```
+
+Secuencia practicada:
+
+```bash
+git add .
+git commit -m "Git 3 login"
+git switch main
+git add .
+git commit -m "Git 3 v3"
+git switch login
+git merge main
+git commit -m "Correccion conflicto"
+git add .
+git commit -m "Correccion conflicto"
+git status
+git log
+```
+
+- El primer intento de commit fue rechazado.
+- El conflicto afectó a hellogit3.py.
+- Git add marcó el archivo como resuelto.
+- El commit de resolución fue e459d17.
+- Los padres del merge fueron c7fd92d y e77b021.
+- El working tree terminó limpio.
+- Ours representa la rama actual durante un merge.
+- Theirs representa la rama entrante.
+- La selección de versiones completas puede descartar cambios.
+- El material oficial contiene una sintaxis incorrecta:
+  para seleccionar versiones individuales se utiliza
+  git checkout --ours o git checkout --theirs,
+  no git merge --ours, --mine o --theirs.
