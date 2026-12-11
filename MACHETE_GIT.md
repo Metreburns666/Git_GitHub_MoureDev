@@ -460,3 +460,46 @@ git tree
 - Main y login apuntan al mismo commit.
 - Fusionar una rama no elimina su referencia.
 - El working tree terminó limpio.
+
+### Clase 24 — Eliminación de ramas en Git
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git branch --delete <nombre_rama>` | Eliminar una rama local | No |
+| `git branch -d <nombre_rama>` | Eliminar una rama local | Sí |
+| `git branch` | Listar ramas locales | Sí |
+| `git reflog` | Consultar movimientos anteriores de HEAD | Sí |
+| `git checkout <hash>` | Desplazarse a un commit | Sí |
+| `git checkout main` | Regresar a main | Sí |
+| `git switch login` | Intentar acceder a login | Sí, rechazado |
+| `git tree` | Visualizar historial y referencias | Sí |
+| `git log` | Consultar historial de commits | Sí |
+
+Secuencia practicada:
+
+```bash
+git branch -d login
+git tree
+git branch
+git reflog
+git checkout ec2f25f
+git tree
+git checkout main
+git tree
+git log
+git switch login
+```
+
+- Eliminar una rama elimina su referencia.
+- Los commits reintegrados permanecen accesibles.
+- Reflog permite localizar commits anteriores.
+- Checkout por hash deja HEAD separado de la rama.
+- Acceder a un commit no recrea una rama eliminada.
+- La recuperación depende de la disponibilidad de los commits.
+- Los registros del reflog no son permanentes.
+- Login fue eliminada cuando apuntaba a ec2f25f.
+- Main conservó los doce commits.
+- No se generaron nuevos commits.
+- Git switch login devolvió fatal: invalid reference: login.
+- La rama login no fue recreada.
+- HEAD terminó asociado a main.
