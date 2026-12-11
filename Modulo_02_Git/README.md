@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 20/24 (83,33 %).
+Progreso: 21/24 (87,50 %).
 
 ## Clases completadas
 
@@ -27,10 +27,10 @@ Progreso: 20/24 (83,33 %).
 - [Clase 19 — Git branch y Git switch](Clase_19_Git_Branch_Y_Git_Switch/README.md) — Completada
 - [Clase 20 — Git merge](Clase_20_Git_Merge/README.md) — Completada
 - [Clase 21 — Resolución de conflictos en Git](Clase_21_Resolucion_De_Conflictos_En_Git/README.md) — Completada
+- [Clase 22 — Git stash](Clase_22_Git_Stash/README.md) — Completada
 
 ## Clases pendientes
 
-- - Clase 22 — git stash.
 - - Clase 23 — Reintegración de ramas en Git.
 - - Clase 24 — Eliminación de ramas en Git.
 - - Clase 25 — Test de conocimientos: Git (parte 2).

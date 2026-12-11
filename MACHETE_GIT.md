@@ -375,3 +375,47 @@ git log
   para seleccionar versiones individuales se utiliza
   git checkout --ours o git checkout --theirs,
   no git merge --ours, --mine o --theirs.
+
+### Clase 22 — Git stash
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git stash` | Guardar temporalmente cambios | Sí |
+| `git stash pop` | Recuperar cambios y eliminar la entrada | Sí |
+| `git stash apply` | Recuperar cambios conservando la entrada | No |
+| `git stash list` | Listar entradas almacenadas | Sí |
+| `git stash drop <stash>` | Eliminar una entrada específica | Sí, sin argumento |
+| `git stash clear` | Eliminar todas las entradas | No |
+
+Secuencia practicada:
+
+```bash
+git switch main
+git stash
+git stash list
+git switch main
+git switch login
+git switch main
+git stash list
+git switch login
+git stash list
+git stash pop
+git add .
+git commit -m "Login v2"
+git stash
+git stash list
+git stash drop
+```
+
+- El primer cambio de rama fue rechazado para proteger login.py.
+- Git stash permitió cambiar de rama sin realizar un commit.
+- La pila pertenece al repositorio y no exclusivamente a una rama.
+- Stash@{0} representa la entrada más reciente.
+- WIP significa Work In Progress.
+- Pop recupera los cambios y elimina la entrada si tiene éxito.
+- Apply recupera los cambios conservando la entrada.
+- Drop elimina una entrada sin recuperar sus cambios.
+- Drop sin argumentos elimina la entrada más reciente.
+- Clear elimina todas las entradas.
+- La recuperación de entradas eliminadas no está garantizada.
+- El nuevo commit de login fue ec2f25f, Login v2.
