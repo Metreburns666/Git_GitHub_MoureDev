@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 11/24 (45,83 %).
+Progreso: 12/24 (50,00 %).
 
 ## Clases completadas
 
@@ -33,3 +33,9 @@ Progreso: 11/24 (45,83 %).
 - - Clase 23 — Reintegración de ramas en Git.
 - - Clase 24 — Eliminación de ramas en Git.
 - - Clase 25 — Test de conocimientos: Git (parte 2).
+
+## Clase 13 — Test de conocimientos: Git (parte 1)
+
+- Estado: Completada y aprobada.
+- Resultado: 10/10 (100 %).
+- [Documentación de la clase](Clase_13_Test_De_Conocimientos_Git_Parte_1/README.md)
