@@ -204,3 +204,31 @@ deja de rastrear automáticamente archivos ya versionados.
 - Checkout HEAD -- . puede descartar cambios preparados
   y no preparados.
 - Posicionarse en el último commit no implica regresar a main.
+
+### Clase 17 — Git reset --hard y Git reflog
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git reset --hard` | Restablecer índice y archivos rastreados a HEAD | No de forma independiente |
+| `git reset --hard <hash>` | Restablecer el estado a un commit | Sí |
+| `git reflog` | Consultar movimientos locales de HEAD | Sí |
+| `git checkout <hash>` | Desplazarse a un commit | Sí |
+| `git checkout main` | Regresar a main | Sí |
+| `git log` | Consultar historial de commits | Sí |
+| `git tree` | Visualizar historial y referencias | Sí |
+
+- Reset --hard puede descartar cambios no registrados.
+- Reset mueve el puntero de la rama cuando HEAD está asociado.
+- Checkout por hash deja HEAD separado de la rama.
+- Reflog permite localizar commits anteriores.
+- La recuperación depende de que los commits sigan disponibles.
+
+Secuencia practicada:
+
+```bash
+git reset --hard 61f9c20
+git reflog
+git checkout 74485a7
+git checkout main
+git reset --hard 74485a7
+```
