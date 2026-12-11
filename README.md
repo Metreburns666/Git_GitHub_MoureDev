@@ -3,8 +3,8 @@
 Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 
 - Inicio: 10/12/2026.
-- Clases completadas: 13/64.
-- Progreso: 20,31 %.
+- Clases completadas: 14/64.
+- Progreso: 21,88 %.
 - Clases restantes: 52.
 - Módulos completados: 1/6.
 
@@ -13,7 +13,7 @@ Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 | Módulo | Clases | Progreso |
 |---|---:|---:|
 | [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
-| [02 — Git](Modulo_02_Git/README.md) | 12/24 | 50,00 % |
+| [02 — Git](Modulo_02_Git/README.md) | 13/24 | 54,17 % |
 | 03 — GitHub | 0/19 | 0 % |
 | 04 — Extras | 0/8 | 0 % |
 | 05 — GitHub Actions | 0/7 | 0 % |

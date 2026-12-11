@@ -1,6 +1,6 @@
 # Módulo 02 — Git
 
-Progreso: 12/24 (50,00 %).
+Progreso: 13/24 (54,17 %).
 
 ## Clases completadas
 

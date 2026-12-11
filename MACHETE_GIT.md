@@ -151,3 +151,24 @@ git tree
 
 El alias está disponible en todos los repositorios
 Git del usuario.
+
+## Clase 14 — Fichero .gitignore
+
+| Comando | Descripción |
+|---|---|
+| `touch .gitignore` | Crear el fichero de exclusiones. |
+| `git add .gitignore` | Preparar el fichero para un commit. |
+| `git status` | Consultar el estado del repositorio. |
+
+### Patrones de exclusión
+
+```gitignore
+**/.DS_Store
+archivo_temporal.txt
+carpeta_temporal/
+*.log
+**/temp
+```
+
+El fichero .gitignore no elimina archivos del sistema ni
+deja de rastrear automáticamente archivos ya versionados.
