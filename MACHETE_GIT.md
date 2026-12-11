@@ -172,3 +172,16 @@ carpeta_temporal/
 
 El fichero .gitignore no elimina archivos del sistema ni
 deja de rastrear automáticamente archivos ya versionados.
+
+### Clase 15 — git diff
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git status` | Identificar archivos modificados | Sí |
+| `git diff` | Mostrar cambios no preparados | Sí |
+| `git diff <hash_a> <hash_b>` | Comparar dos commits | No |
+| `git diff --name-only <hash_a> <hash_b>` | Listar archivos con diferencias entre commits | No |
+
+- `-`: línea eliminada.
+- `+`: línea añadida.
+- Git diff permite revisar cambios sin modificar el repositorio.

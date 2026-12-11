@@ -1,10 +1,9 @@
 # Módulo 02 — Git
 
-Progreso: 13/24 (54,17 %).
+Progreso: 14/24 (58,33 %).
 
 ## Clases completadas
 
-- [Clase 14 — Fichero .gitignore](Clase_14_Fichero_Gitignore/README.md)
 
 - [Clase 02 — Introducción a Git](Clase_02_Introduccion_A_Git/README.md) — Completada
 - [Clase 03 — Historia de Git](Clase_03_Historia_De_Git/README.md) — Completada
@@ -19,12 +18,12 @@ Progreso: 13/24 (54,17 %).
 - [Clase 11 — git checkout y git reset](Clase_11_Git_Checkout_Y_Git_Reset/README.md) — Completada
 
 - [Clase 12 — git alias](Clase_12_Git_Alias/README.md) — Completada
+- [Clase 13 — Test de conocimientos: Git (parte 1)](Clase_13_Test_De_Conocimientos_Git_Parte_1/README.md) — Completada
+- [Clase 14 — Fichero .gitignore](Clase_14_Fichero_Gitignore/README.md) — Completada
+- [Clase 15 — git diff](Clase_15_Git_Diff/README.md) — Completada
 
 ## Clases pendientes
 
-- - Clase 13 — Test de conocimientos: Git (parte 1).
-- - Clase 14 — Fichero .gitignore.
-- - Clase 15 — git diff.
 - - Clase 16 — Desplazamiento en una rama.
 - - Clase 17 — git reset --hard y git reflog.
 - - Clase 18 — git tag.
