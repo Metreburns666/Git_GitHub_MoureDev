@@ -543,3 +543,49 @@ git switch login
 | [Guía rápida de Git](https://training.github.com/downloads/es_ES/github-git-cheat-sheet/) | Consultar comandos y sintaxis |
 | [GitHub](https://github.com/) | Alojar y gestionar repositorios |
 | [GitHub Docs](https://docs.github.com/es) | Consultar funcionalidades y procedimientos |
+
+### Clase 28 — Repositorio personal
+
+#### Requisitos del README de perfil
+
+- Repositorio público con el mismo nombre que el usuario.
+- README.md con contenido en el directorio raíz.
+
+#### Markdown
+
+| Sintaxis | Resultado |
+|---|---|
+| `# Texto` | Encabezado principal |
+| `## Texto` | Encabezado secundario |
+| `### Texto` | Encabezado de tercer nivel |
+| `**Texto**` | Negrita |
+| `*Texto*` | Cursiva |
+| `- Texto` | Lista desordenada |
+| `1. Texto` | Lista ordenada |
+| `[Texto](URL)` | Enlace |
+| `![Texto](ruta)` | Imagen |
+| `[![Texto](ruta)](URL)` | Imagen con enlace |
+| `---` | Separador horizontal |
+
+#### GitHub CLI — Práctica complementaria
+
+```bash
+gh repo create USUARIO/REPOSITORIO --public --add-readme --clone
+```
+
+| Comando o parámetro | Función |
+|---|---|
+| `gh repo create` | Crear un repositorio en GitHub |
+| `--public` | Visibilidad pública |
+| `--description "Texto"` | Definir descripción |
+| `--add-readme` | Crear README inicial |
+| `--clone` | Clonar localmente |
+| `git remote -v` | Consultar remotos y direcciones |
+
+#### Imagen enlazada mediante HTML
+
+```html
+<a href="URL">
+    <img src="./assets/imagen.svg" width="600" />
+</a>
+```
