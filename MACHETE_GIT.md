@@ -533,3 +533,13 @@ git switch login
 - Segundo test oficial: 10/10 (100 %).
 - Resultado acumulado: 20/20 (100 %).
 - Siguiente módulo: 03 — GitHub.
+
+## Módulo 03 — GitHub
+
+### Clase 26 — Introducción a GitHub
+
+| Recurso | Utilidad |
+|---|---|
+| [Guía rápida de Git](https://training.github.com/downloads/es_ES/github-git-cheat-sheet/) | Consultar comandos y sintaxis |
+| [GitHub](https://github.com/) | Alojar y gestionar repositorios |
+| [GitHub Docs](https://docs.github.com/es) | Consultar funcionalidades y procedimientos |
