@@ -40,4 +40,4 @@ Módulo 02 — Git finalizado el 11/12/2026.
 
 Módulo 03 — GitHub iniciado el 14/12/2026.
 
-Próxima clase: 35.
+Próxima clase: 35 — "git fetch" y "git pull".

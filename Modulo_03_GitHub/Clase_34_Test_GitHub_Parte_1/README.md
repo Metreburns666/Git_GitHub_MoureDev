@@ -204,4 +204,4 @@ Se conserva el estado registrado durante la Clase 33.
 
 ## Próxima clase
 
-Clase 35.
+Clase 35 — "git fetch" y "git pull".

@@ -22,7 +22,7 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - [Clase 32 — "git remote"](Clase_32_Git_Remote/README.md) — Completada
 - [Clase 33 — Subida de un proyecto a GitHub](Clase_33_Subida_De_Un_Proyecto_A_GitHub/README.md) — Completada
 - [Clase 34 — Test de conocimientos: GitHub (parte 1)](Clase_34_Test_GitHub_Parte_1/README.md) — Completada (10/10)
-- Clase 35 — Pendiente
+- Clase 35 — "git fetch" y "git pull" — Pendiente
 
 ## Recursos
 
@@ -36,4 +36,4 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - Clases restantes: 10.
 - Progreso: 47,37 %.
 
-Próxima clase: 35.
+Próxima clase: 35 — "git fetch" y "git pull".
