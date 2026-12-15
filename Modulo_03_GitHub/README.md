@@ -1,6 +1,6 @@
 # Módulo 03 — GitHub
 
-Progreso: 3/19 (15,79 %).
+Progreso: 4/19 (21,05 %).
 
 Estado: En curso.
 
@@ -16,7 +16,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - [Clase 26 — Introducción a GitHub](Clase_26_GitHub/README.md) — Completada
 - [Clase 27 — Primeros pasos en GitHub](Clase_27_Primeros_Pasos_En_GitHub/README.md) — Completada
 - [Clase 28 — Repositorio personal](Clase_28_Repositorio_Personal/README.md) — Completada
-- Clase 29 — Local y Remoto — Pendiente
+- [Clase 29 — Local y Remoto](Clase_29_Local_Y_Remoto/README.md) — Completada
+- Clase 30 — Autenticación SSH en GitHub — Pendiente
 
 ## Recursos
 
@@ -26,8 +27,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 3/19.
-- Clases restantes: 16.
-- Progreso: 15,79 %.
+- Clases completadas: 4/19.
+- Clases restantes: 15.
+- Progreso: 21,05 %.
 
-Próxima clase: 29 — Local y Remoto.
+Próxima clase: 30 — Autenticación SSH en GitHub.
