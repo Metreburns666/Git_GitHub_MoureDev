@@ -18,7 +18,7 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - [Clase 28 — Repositorio personal](Clase_28_Repositorio_Personal/README.md) — Completada
 - [Clase 29 — Local y Remoto](Clase_29_Local_Y_Remoto/README.md) — Completada
 - [Clase 30 — Autenticación SSH en GitHub](Clase_30_Autenticacion_SSH_En_GitHub/README.md) — Completada
-- Clase 31 — Pendiente
+- Clase 31 — Repositorio proyecto — Pendiente
 
 ## Recursos
 
@@ -32,4 +32,4 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - Clases restantes: 14.
 - Progreso: 26,32 %.
 
-Próxima clase: 31.
+Próxima clase: 31 — Repositorio proyecto.
