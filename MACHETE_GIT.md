@@ -993,3 +993,41 @@ git push --tags
 - Sin commits pendientes; working tree limpio.
 - Etiqueta local cuarto_commit; ninguna remota.
 - git push --tags estudiado, no ejecutado.
+
+## Clase 38 — Fork en GitHub
+
+Un Fork crea una copia remota de un repositorio en otra cuenta
+de GitHub. No equivale a git clone.
+
+```bash
+# Clonar el repositorio original
+git clone git@github.com:mouredev/hello-git.git Hello_Git_Original
+
+# Consultar permisos
+gh repo view mouredev/hello-git --json viewerPermission,isFork
+
+# Comprobar un push sin actualizar el remoto
+git push --dry-run
+
+# Clonar el Fork personal
+git clone git@github.com:Metreburns666/hello-git.git Hello_Git_Fork
+
+# Consultar permisos y repositorio padre
+gh repo view Metreburns666/hello-git --json viewerPermission,isFork,parent
+
+# Publicar cambios en el Fork
+git push origin main
+
+# Consultar una rama remota
+git ls-remote origin refs/heads/main
+
+# Consultar otro repositorio local sin cambiar de directorio
+git -C /home/metre/Development/Hello_Git_Fork status -sb
+```
+
+Resultado práctico:
+
+- Original: permisos READ; push rechazado.
+- Fork: permisos ADMIN; push exitoso.
+- Commit publicado: 1c8d989a.
+- Repositorio original y Hello_Git intactos.
