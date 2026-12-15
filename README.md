@@ -40,4 +40,4 @@ Módulo 02 — Git finalizado el 11/12/2026.
 
 Módulo 03 — GitHub iniciado el 14/12/2026.
 
-Próxima clase: 34.
+Próxima clase: 34 — Test de conocimientos: GitHub (parte 1).
