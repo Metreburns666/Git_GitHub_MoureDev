@@ -736,3 +736,75 @@ gh repo view Metreburns666/Hello_Git --json name,visibility,isEmpty,sshUrl
 - Main y origin/main sincronizadas.
 - Commit final: ec2f25f.
 - Working tree limpio.
+
+### Clase 33 — Subida de un proyecto a GitHub
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `code .` | Abrir el proyecto en VS Code | Sí |
+| `git status` | Consultar el estado local | Sí |
+| `git add hellogit.py` | Preparar la modificación | Sí |
+| `git commit -m "Hello GitHub"` | Registrar el cambio local | Sí |
+| `git push` | Publicar commits | Sí, rechazado |
+| `git pull origin main` | Obtener e integrar cambios remotos | No |
+| `git tree` | Visualizar historial local | Sí |
+
+Git pull origin main figura en la descripción oficial,
+pero no fue ejecutado durante la práctica.
+
+#### Comandos complementarios ejecutados
+
+| Comando | Función |
+|---|---|
+| `git rev-parse --short HEAD` | Consultar el hash abreviado actual |
+| `git rev-parse --short origin/main` | Consultar el hash de seguimiento remoto |
+| `git ls-remote origin refs/heads/main` | Consultar main directamente en el servidor |
+
+#### Secuencia practicada
+
+```bash
+cd ~/Development/Hello_Git
+pwd
+git status
+git remote -v
+git tree
+ls -la
+code .
+git status
+git add hellogit.py
+git commit -m "Hello GitHub"
+git push
+git status
+git rev-parse --short HEAD
+git rev-parse --short origin/main
+git ls-remote origin refs/heads/main
+```
+
+#### Conceptos importantes
+
+- Un commit local no se publica automáticamente.
+- GitHub permite crear commits desde su interfaz web.
+- Git status no consulta directamente el servidor.
+- Origin/main puede contener información desactualizada.
+- Git ls-remote consulta referencias del servidor.
+- Git ls-remote no actualiza origin/main.
+- Working tree clean no garantiza sincronización.
+- Git rechaza por defecto actualizaciones non-fast-forward.
+- Divergencia de historiales no equivale a conflicto de archivos.
+- Un push rechazado no elimina el commit local.
+- Dos ramas con igual cantidad de commits pueden divergir.
+
+#### Resultado de la práctica
+
+| Referencia | Commit |
+|---|---|
+| HEAD / main | f860538 |
+| origin/main | ec2f25f |
+| main en GitHub | 37f7afa |
+
+- Commit local: Hello GitHub.
+- Commit remoto: Create README.md.
+- Push rechazado: fetch first.
+- Working tree limpio.
+- Historiales divergentes.
+- Sincronización pendiente intencionalmente.
