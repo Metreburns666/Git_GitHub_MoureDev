@@ -921,3 +921,54 @@ en la Clase 33, con sincronización pendiente.
 - Ningún commit remoto pendiente de integrar.
 - Sin conflictos.
 - No se ejecutó push en Hello_Git.
+
+## Clase 36 — git clone
+
+Clona un repositorio existente y configura automáticamente
+el remoto origin y el seguimiento de la rama predeterminada.
+
+### Sintaxis
+
+```bash
+git clone <URL>
+```
+
+### SSH
+
+```bash
+git clone git@github.com:usuario/repositorio.git
+```
+
+### HTTPS
+
+```bash
+git clone https://github.com/usuario/repositorio.git
+```
+
+### Verificación
+
+```bash
+git status
+git remote -v
+git branch -a
+git log -5 --oneline
+ls -la
+```
+
+### Conceptos importantes
+
+- Conserva archivos, historial y estructura interna de Git.
+- No requiere ejecutar git init previamente.
+- Descargar un ZIP no equivale a clonar.
+- No descarga commits locales sin publicar en el remoto.
+- Eliminar un clon local no elimina el repositorio remoto.
+- SSH es el protocolo elegido para nuestras prácticas.
+
+### Resultado de la práctica
+
+Clonación de Hello_Git mediante SSH.
+38 objetos recibidos y 11 deltas resueltos.
+HEAD del clon: 37f7afa.
+Clon eliminado después de verificarlo.
+Repositorio original conservado en cdeff1b,
+con dos commits locales pendientes de publicar.
