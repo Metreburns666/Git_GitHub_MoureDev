@@ -656,3 +656,28 @@ ssh -T git@github.com
   aunque la autenticación sea exitosa.
 - No eliminar entradas known_hosts sin investigar
   cambios inesperados de identidad.
+
+
+### Clase 31 — Repositorio proyecto
+
+| Opción | Función |
+|---|---|
+| Repository name | Identificar el repositorio. |
+| Description | Describir su finalidad. |
+| README.md | Incorporar documentación inicial. |
+| .gitignore | Definir patrones de exclusión. |
+| Repositorio vacío | Crear un remoto sin commits iniciales. |
+
+Procedimiento desde GitHub:
+
+Repositories > New > Configuración > Create repository.
+
+Acceso directo: https://github.com/new
+
+- Crear un remoto no sincroniza automáticamente el proyecto local.
+- Un repositorio vacío no contiene commits iniciales.
+- Compartir una URL no concede permisos de escritura.
+- Si existe un historial local, considerar un remoto vacío.
+- Mantener separados los repositorios con finalidades distintas.
+- No se creó un repositorio adicional durante esta clase.
+- No se introdujeron nuevos comandos oficiales.
