@@ -1,6 +1,6 @@
 # Módulo 03 — GitHub
 
-Progreso: 9/19 (47,37 %).
+Progreso: 10/19 (52,63 %).
 
 Estado: En curso.
 
@@ -22,7 +22,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - [Clase 32 — "git remote"](Clase_32_Git_Remote/README.md) — Completada
 - [Clase 33 — Subida de un proyecto a GitHub](Clase_33_Subida_De_Un_Proyecto_A_GitHub/README.md) — Completada
 - [Clase 34 — Test de conocimientos: GitHub (parte 1)](Clase_34_Test_GitHub_Parte_1/README.md) — Completada (10/10)
-- Clase 35 — "git fetch" y "git pull" — Pendiente
+- [Clase 35 — "git fetch" y "git pull"](Clase_35_Git_Fetch_Y_Git_Pull/README.md) — Completada
+- Clase 36 — "git clone" — Pendiente
 
 ## Recursos
 
@@ -32,8 +33,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 9/19.
-- Clases restantes: 10.
-- Progreso: 47,37 %.
+- Clases completadas: 10/19.
+- Clases restantes: 9.
+- Progreso: 52,63 %.
 
-Próxima clase: 35 — "git fetch" y "git pull".
+Próxima clase: 36 — "git clone".

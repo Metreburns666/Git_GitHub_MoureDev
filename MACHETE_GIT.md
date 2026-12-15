@@ -866,3 +866,58 @@ No se ejecutaron durante el test.
 
 El repositorio Hello_Git conserva el estado registrado
 en la Clase 33, con sincronización pendiente.
+
+### Clase 35 — "git fetch" y "git pull"
+
+| Comando | Función | Ejecutado |
+|---|---|---|
+| `git fetch` | Descargar objetos y actualizar referencias remotas | Sí |
+| `git config pull.rebase false` | Configurar pull mediante merge | Sí |
+| `git pull` | Descargar e integrar cambios | Sí, rechazado inicialmente |
+| `git pull origin main` | Descargar e integrar main del remoto origin | Sí |
+| `git log` | Consultar historial alcanzable desde HEAD | Sí |
+| `git tree` | Visualizar historial y referencias | Sí |
+| `git config --local --get pull.rebase` | Consultar estrategia local | Sí |
+| `git rev-list --left-right --count main...origin/main` | Contar commits exclusivos | Sí |
+| `git ls-remote origin refs/heads/main` | Consultar la referencia real en GitHub | Sí |
+| `git config pull.rebase true` | Configurar pull mediante rebase | No |
+| `git config pull.ff only` | Permitir únicamente fast-forward | No |
+| `git push` | Publicar commits locales | No |
+
+#### Secuencia principal practicada
+
+    git fetch
+    git log
+    git tree
+    git pull
+    git pull origin main
+    git config pull.rebase false
+    git pull origin main
+
+#### Conceptos importantes
+
+- Fetch descarga objetos sin integrar los cambios.
+- Pull descarga e integra cambios en la rama activa.
+- Origin/main es una referencia local de seguimiento remoto.
+- Merge integra ambos historiales.
+- Rebase reaplica commits sobre otro historial.
+- Fast-forward only rechaza historiales divergentes.
+- Divergencia no equivale a conflicto.
+- Pull puede requerir una estrategia de integración.
+- La configuración sin --global es local al repositorio.
+- Pull no publica commits en GitHub.
+
+#### Resultado de la práctica
+
+- Origin/main actualizado de ec2f25f a 37f7afa.
+- Pull inicial rechazado por divergencia.
+- Configuración pull.rebase establecida en false.
+- Fusión realizada mediante la estrategia ort.
+- Commit de fusión: cdeff1b.
+- Padres: f860538 y 37f7afa.
+- README.md incorporado correctamente.
+- Working tree limpio.
+- Main adelantada dos commits respecto a origin/main.
+- Ningún commit remoto pendiente de integrar.
+- Sin conflictos.
+- No se ejecutó push en Hello_Git.
