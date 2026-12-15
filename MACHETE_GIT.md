@@ -681,3 +681,58 @@ Acceso directo: https://github.com/new
 - Mantener separados los repositorios con finalidades distintas.
 - No se creó un repositorio adicional durante esta clase.
 - No se introdujeron nuevos comandos oficiales.
+
+### Clase 32 — "git remote"
+
+| Comando | Función |
+|---|---|
+| `git remote` | Listar nombres de remotos |
+| `git remote -v` | Consultar remotos y URLs |
+| `git remote add origin URL` | Registrar un remoto |
+| `git push` | Publicar según la configuración existente |
+| `git push -u origin main` | Publicar main y establecer upstream |
+| `git push --set-upstream origin main` | Equivalente a la opción -u |
+| `git branch -vv` | Consultar ramas y upstream |
+| `git rev-parse HEAD` | Consultar el hash actual |
+| `git rev-parse origin/main` | Consultar el hash de seguimiento remoto |
+| `git ls-remote origin refs/heads/main` | Consultar la rama main del servidor |
+| `git rev-list --count HEAD` | Contar commits alcanzables desde HEAD |
+
+#### Secuencia practicada
+
+```bash
+git remote add origin git@github.com:Metreburns666/Hello_Git.git
+git remote -v
+git push
+git push -u origin main
+git status
+git branch -vv
+git tree
+```
+
+#### Creación alternativa mediante GitHub CLI
+
+```bash
+gh repo create Metreburns666/Hello_Git --private
+gh repo view Metreburns666/Hello_Git --json name,visibility,isEmpty,sshUrl
+```
+
+- Origin es un nombre convencional de remoto.
+- Origin/main es una referencia local de seguimiento remoto.
+- Añadir un remoto no publica commits.
+- Configurar un remoto no establece automáticamente upstream.
+- La opción -u establece la rama de seguimiento.
+- Git push publica commits y referencias, no cambios sin commit.
+- Un push de main no publica automáticamente todas las etiquetas.
+- La autenticación SSH no garantiza permisos sobre cualquier repositorio.
+- Verificar las referencias local y remota después de publicar.
+
+#### Resultado de la práctica
+
+- Repositorio privado Metreburns666/Hello_Git creado.
+- Remoto origin configurado mediante SSH.
+- Error de upstream reproducido y resuelto.
+- Doce commits publicados.
+- Main y origin/main sincronizadas.
+- Commit final: ec2f25f.
+- Working tree limpio.
