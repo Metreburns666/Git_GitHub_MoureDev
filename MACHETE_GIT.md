@@ -972,3 +972,24 @@ HEAD del clon: 37f7afa.
 Clon eliminado después de verificarlo.
 Repositorio original conservado en cdeff1b,
 con dos commits locales pendientes de publicar.
+
+## Clase 37 — git push
+
+Publica commits locales en un repositorio remoto.
+
+```bash
+git push
+git push origin main
+git push --tags
+```
+
+- Un working tree limpio no implica sincronización remota.
+- Push publica commits; no registra archivos sin commit.
+- Las etiquetas se publican explícitamente con --tags.
+- Antes de publicar, comprobar el estado e integrar cambios remotos si corresponde.
+- Práctica: main remota pasó de 37f7afa a cdeff1b.
+- Dos commits publicados; cinco objetos y 525 bytes enviados.
+- HEAD, origin/main y main en GitHub coinciden en cdeff1b.
+- Sin commits pendientes; working tree limpio.
+- Etiqueta local cuarto_commit; ninguna remota.
+- git push --tags estudiado, no ejecutado.
