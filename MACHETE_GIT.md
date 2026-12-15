@@ -589,3 +589,70 @@ gh repo create USUARIO/REPOSITORIO --public --add-readme --clone
     <img src="./assets/imagen.svg" width="600" />
 </a>
 ```
+
+### Clase 30 — Autenticación SSH en GitHub
+
+| Comando | Función |
+|---|---|
+| `ssh-keygen -t ed25519 -C "correo@example.com"` | Generar claves Ed25519 |
+| `eval "$(ssh-agent -s)"` | Iniciar y configurar el agente en Bash |
+| `ssh-add ~/.ssh/id_ed25519` | Cargar la identidad privada |
+| `ssh-add -l` | Listar identidades cargadas |
+| `ssh-keygen -lf ~/.ssh/id_ed25519.pub` | Consultar fingerprint |
+| `ls -ld ~/.ssh` | Consultar permisos del directorio |
+| `ls -l ~/.ssh` | Listar archivos y permisos |
+| `cat ~/.ssh/id_ed25519.pub` | Mostrar clave pública |
+| `clip.exe < ~/.ssh/id_ed25519.pub` | Copiar clave pública desde WSL |
+| `ssh -T git@github.com` | Probar autenticación SSH |
+| `gh auth status` | Consultar autenticación GitHub CLI |
+| `gh config get git_protocol` | Consultar protocolo configurado |
+| `git remote -v` | Consultar URLs remotas |
+| `echo $?` | Consultar código de salida anterior |
+
+#### Archivos SSH
+
+| Archivo | Función |
+|---|---|
+| `~/.ssh/id_ed25519` | Clave privada |
+| `~/.ssh/id_ed25519.pub` | Clave pública |
+| `~/.ssh/known_hosts` | Identidades de servidores conocidos |
+| `~/.ssh/config` | Configuración opcional del cliente |
+
+#### Permisos habituales
+
+- Directorio .ssh: 700.
+- Clave privada: 600.
+- Clave pública: 644.
+
+#### Secuencia de configuración
+
+```bash
+ssh-keygen -t ed25519 -C "correo@example.com"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+ssh-add -l
+```
+
+Registrar la clave pública en GitHub:
+
+Settings > SSH and GPG keys > New SSH key.
+
+Seleccionar Authentication Key.
+
+Verificar la huella oficial del servidor antes de
+aceptar una primera conexión.
+
+```bash
+ssh -T git@github.com
+```
+
+- La clave privada nunca se comparte.
+- La passphrase protege la clave privada.
+- HTTPS y SSH pueden coexistir.
+- El protocolo depende de la URL remota.
+- UseKeychain y --apple-use-keychain son específicos
+  de macOS.
+- GitHub puede devolver código 1 en su prueba SSH
+  aunque la autenticación sea exitosa.
+- No eliminar entradas known_hosts sin investigar
+  cambios inesperados de identidad.
