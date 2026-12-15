@@ -808,3 +808,61 @@ git ls-remote origin refs/heads/main
 - Working tree limpio.
 - Historiales divergentes.
 - Sincronización pendiente intencionalmente.
+
+### Clase 34 — Test de conocimientos: GitHub (parte 1)
+
+#### Resultado oficial
+
+- Fecha: 15/12/2026.
+- Respuestas correctas: 10/10.
+- Calificación: 100 %.
+- Mínimo requerido: 80 %.
+- Estado: Aprobado.
+- Evaluaciones acumuladas: 30/30 (100 %).
+
+#### Repaso conceptual
+
+| Concepto | Definición |
+|---|---|
+| Git | Sistema de control de versiones distribuido |
+| GitHub | Plataforma de alojamiento y colaboración |
+| Repositorio local | Repositorio almacenado en el equipo |
+| Repositorio remoto | Repositorio ubicado externamente al local |
+| SSH | Protocolo de conexión segura y autenticación mediante claves |
+| Origin | Nombre convencional de un remoto |
+| Push | Envío de objetos y actualización de referencias remotas |
+| Upstream | Rama de seguimiento configurada para una rama local |
+
+#### Comandos repasados
+
+| Comando | Función |
+|---|---|
+| `git remote add origin URL` | Agregar un remoto |
+| `git remote -v` | Consultar remotos configurados |
+| `git remote remove origin` | Eliminar un remoto |
+| `git remote rm origin` | Forma abreviada de eliminar un remoto |
+| `git push origin main` | Publicar commits de main |
+| `git push -u origin main` | Publicar y configurar upstream |
+
+#### Conceptos importantes
+
+- Git puede funcionar sin GitHub.
+- Un repositorio local permite trabajar sin conexión.
+- Un remoto no tiene que estar necesariamente en Internet.
+- La clave privada SSH nunca debe compartirse.
+- Agregar un remoto no sincroniza automáticamente los repositorios.
+- Git push no publica cambios sin commit.
+- Git remote -v consulta la configuración local.
+- Git push necesita un destino configurado o indicado explícitamente.
+- Eliminar un remoto local no elimina el repositorio de GitHub.
+- SSH y HTTPS permiten conexiones seguras.
+- HTTPS puede utilizar gestores de credenciales.
+- SSH permite autenticarse mediante claves criptográficas.
+
+#### Observaciones
+
+Los comandos fueron repasados conceptualmente.
+No se ejecutaron durante el test.
+
+El repositorio Hello_Git conserva el estado registrado
+en la Clase 33, con sincronización pendiente.
