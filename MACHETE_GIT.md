@@ -1432,3 +1432,83 @@ code .
 Herramienta gráfica de mayor interés personal: GitKraken.
 
 Se mantiene el entorno habitual sin instalaciones adicionales.
+
+## Clase 48 — Git y GitHub "flow"
+
+### Conceptos
+
+- Workflow: convenciones para organizar el trabajo colaborativo.
+- GitFlow: modelo de ramificación propuesto en 2010.
+- GitHub Flow: modelo basado en main y ramas temporales.
+- El workflow debe adaptarse a las necesidades del proyecto.
+
+### Ramas de GitFlow
+
+| Rama | Función | Origen | Destino habitual |
+|---|---|---|---|
+| main | Versiones estables | Principal | Permanente |
+| develop | Integración | main inicialmente | Permanente |
+| feature/* | Funcionalidades | develop | develop |
+| release/* | Lanzamientos | develop | main y develop |
+| hotfix/* | Correcciones urgentes | main | main y develop |
+
+### Comandos de la extensión git-flow
+
+```bash
+git flow init
+
+git flow feature start jwt-auth
+git flow feature finish jwt-auth
+
+git flow release start 1.1.0
+git flow release finish 1.1.0
+
+git flow hotfix start 1.1.1
+git flow hotfix finish 1.1.1
+```
+
+git-flow es una extensión y no un comando nativo de Git.
+
+### Equivalencia conceptual con Git nativo
+
+```bash
+git switch develop
+git switch -c feature/jwt-auth
+
+# Después de desarrollar y confirmar los cambios:
+git switch develop
+git merge --no-ff feature/jwt-auth
+```
+
+En equipos con ramas protegidas, utilizar Pull Requests
+según las reglas del repositorio.
+
+### GitFlow vs. GitHub Flow
+
+| Aspecto | GitFlow | GitHub Flow |
+|---|---|---|
+| Ramas permanentes | main y develop | main |
+| Complejidad | Mayor | Menor |
+| Lanzamientos | Planificados | Frecuentes |
+
+### Integración profesional
+
+- Issues para gestionar tareas y errores.
+- Pull Requests para revisar cambios.
+- Protección de ramas para controlar integraciones.
+- GitHub Actions para ejecutar comprobaciones.
+- Tags y Releases para identificar versiones.
+
+Finalizar una rama no implica automáticamente realizar
+un push ni desplegar una aplicación.
+
+### Recursos
+
+- https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+- https://nvie.com/posts/a-successful-git-branching-model/
+- https://docs.github.com/en/get-started/using-github/github-flow
+
+Clase teórica completada. Los comandos se documentaron
+como referencia y no como operaciones ejecutadas.
+
+Práctica reservada para la clase 49.
