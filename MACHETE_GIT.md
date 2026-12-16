@@ -1249,3 +1249,75 @@ git push origin main
 - Total: 40/40 (100 %).
 - Módulo 03 finalizado: 19/19 clases.
 - Progreso general: 44/64 (68,75 %).
+
+## Clase 45 — Markdown en GitHub
+
+Markdown es un lenguaje de marcado ligero para documentar
+proyectos mediante archivos de texto plano `.md`.
+
+GitHub utiliza GitHub Flavored Markdown (GFM).
+
+### Sintaxis rápida
+
+| Sintaxis | Finalidad |
+| --- | --- |
+| `# Título` | Encabezado principal |
+| `## Sección` | Encabezado secundario |
+| `**texto**` | Negrita |
+| `*texto*` | Cursiva |
+| `~~texto~~` | Tachado |
+| `- elemento` | Lista |
+| `1. elemento` | Lista ordenada |
+| `- [ ] tarea` | Tarea pendiente |
+| `- [x] tarea` | Tarea completada |
+| `[texto](URL)` | Enlace |
+| `![alt](ruta)` | Imagen |
+| `> texto` | Cita |
+| `---` | Separador horizontal |
+
+### Bloques de código
+
+Se delimitan con tres backticks y pueden indicar
+el lenguaje para aplicar resaltado de sintaxis.
+
+```bash
+git status
+git log --oneline
+```
+
+### Tablas
+
+```markdown
+| Columna A | Columna B |
+| --- | --- |
+| Valor A | Valor B |
+```
+
+### HTML compatible
+
+```html
+<details>
+  <summary>Más información</summary>
+  Contenido desplegable.
+</details>
+```
+
+GitHub restringe HTML y JavaScript por seguridad.
+
+### Vista previa en VS Code
+
+- Ctrl + Shift + V: vista previa.
+- Ctrl + K, seguido de V: vista previa lateral.
+
+### Buenas prácticas
+
+- Utilizar encabezados jerárquicos.
+- Preferir enlaces relativos dentro del repositorio.
+- Añadir texto alternativo a las imágenes.
+- Identificar el lenguaje de los bloques de código.
+- Documentar instalación, configuración y ejecución.
+- No publicar credenciales ni secretos.
+- Revisar el resultado antes de realizar un commit.
+
+Documentación oficial:
+https://docs.github.com/es/get-started/writing-on-github
