@@ -1368,3 +1368,67 @@ def health_check():
 Actividad completada mediante revisión del material
 oficial y aprovechamiento de la experiencia práctica
 previa. No se repitieron individualmente los ejercicios.
+
+## Clase 47 — Herramientas gráficas (GUI) para Git y GitHub
+
+### Conceptos
+
+- GUI: interfaz gráfica de usuario.
+- CLI: interfaz de línea de comandos.
+- Ambas permiten interactuar con Git.
+- Una GUI no reemplaza los fundamentos del control de versiones.
+
+### Clientes gráficos
+
+| Herramienta | Característica principal |
+|---|---|
+| GitHub Desktop | Gestión visual de repositorios |
+| GitKraken | Visualización de ramas e historial |
+| SourceTree | Cliente Git desarrollado por Atlassian |
+| Fork | Gestión visual especializada en Git |
+| VS Code | Control de versiones integrado |
+| IntelliJ IDEA | Integración de Git en el IDE |
+
+### Equivalencias rápidas
+
+| Acción | Comando |
+|---|---|
+| Estado | `git status` |
+| Stage | `git add` |
+| Unstage | `git restore --staged` |
+| Commit | `git commit` |
+| Push | `git push` |
+| Pull | `git pull` |
+| Fetch | `git fetch` |
+| Crear rama | `git branch` |
+| Cambiar rama | `git switch` |
+| Fusionar | `git merge` |
+| Diferencias | `git diff` |
+| Historial | `git log` |
+
+### Historial gráfico desde la terminal
+
+```bash
+git log --graph --decorate --all --oneline
+git tree
+```
+
+`git tree` es un alias personalizado, no un comando nativo.
+
+### VS Code
+
+```bash
+code .
+```
+
+`Ctrl + Shift + G`: abrir el panel Source Control.
+
+### Criterio profesional
+
+- CLI para automatización, servidores y control avanzado.
+- GUI para revisión visual de cambios, ramas y conflictos.
+- Comprender Git antes de depender de una interfaz gráfica.
+
+Herramienta gráfica de mayor interés personal: GitKraken.
+
+Se mantiene el entorno habitual sin instalaciones adicionales.

@@ -2,16 +2,16 @@
 
 ## Progreso
 
-- Clases completadas: 2/8.
-- Progreso: 25,00 %.
-- Clases restantes: 6.
+- Clases completadas: 3/8.
+- Progreso: 37,50 %.
+- Clases restantes: 5.
 - Estado: En curso.
 
 ## Contenido
 
 - [Clase 45 — Markdown en GitHub](Clase_45_Markdown_En_GitHub/README.md) — Completada.
 - [Clase 46 — Ejercicio práctico Markdown](Clase_46_Ejercicio_Practico_Markdown/README.md) — Completada.
-- Clase 47 — Herramientas gráficas (GUI) para Git y GitHub — Pendiente.
+- [Clase 47 — Herramientas gráficas (GUI) para Git y GitHub](Clase_47_Herramientas_Graficas_GUI_Para_Git_Y_GitHub/README.md) — Completada.
 - Clase 48 — Git y GitHub "flow" — Pendiente.
 - Clase 49 — Ejemplo Gitflow — Pendiente.
 - Clase 50 — "git cherry-pick" y "git rebase" — Pendiente.
@@ -26,4 +26,4 @@
 - Aprender cherry-pick y rebase.
 - Introducir GitHub Pages y GitHub Actions.
 
-Próxima clase: 47 — Herramientas gráficas (GUI) para Git y GitHub.
+Próxima clase: 48 — Git y GitHub "flow".
