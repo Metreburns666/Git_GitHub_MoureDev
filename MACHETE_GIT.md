@@ -1696,3 +1696,54 @@ Repositorio local: Hello_Git_Advanced.
 - Sin remoto y con working tree limpio.
 
 Clase completada el 16/12/2026.
+
+---
+
+## Clase 51 — GitHub Pages y Actions
+
+### GitHub Pages
+
+- Alojamiento de sitios web estáticos.
+- Compatible con HTML, CSS, JavaScript y Jekyll.
+- Sitio de usuario: usuario.github.io.
+- Sitio de proyecto: usuario.github.io/repositorio/.
+- Configuración: Settings > Pages.
+- Admite dominios personalizados.
+- Publicación desde una rama o mediante GitHub Actions.
+- No ejecuta servidores Django, Flask o FastAPI.
+
+### GitHub Actions
+
+Automatización de tareas mediante workflows YAML.
+
+Ubicación: .github/workflows/
+
+- Workflow: flujo de trabajo.
+- Event: evento desencadenante.
+- Job: conjunto de pasos.
+- Step: tarea individual.
+- Runner: entorno de ejecución.
+- Action: componente reutilizable.
+
+Eventos habituales:
+
+- push.
+- pull_request.
+- workflow_dispatch.
+- schedule.
+
+### CI/CD
+
+- CI: integración continua y validaciones automatizadas.
+- Continuous Delivery: preparación continua para publicar.
+- Continuous Deployment: despliegue continuo automatizado.
+
+### Aplicaciones profesionales
+
+- Pruebas automatizadas de Python y Django.
+- Validaciones de código.
+- Automatización de despliegues.
+- Publicación de documentación y portfolios.
+
+Clase teórica completada el 16/12/2026.
+Sin prácticas adicionales.
