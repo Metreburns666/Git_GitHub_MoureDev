@@ -1613,3 +1613,86 @@ Repositorio local: Hello_GitFlow.
 - Working tree limpio.
 
 Clase práctica completada el 16/12/2026.
+
+---
+
+## Clase 50 — git cherry-pick y git rebase
+
+### Cherry-pick
+
+Aplicar cambios de commits específicos sobre la rama actual.
+
+```bash
+git cherry-pick HASH
+git cherry-pick -x HASH
+git cherry-pick --no-commit HASH
+git cherry-pick --edit HASH
+git cherry-pick --continue
+git cherry-pick --abort
+git cherry-pick --skip
+```
+
+- -x registra el commit original en el mensaje.
+- --no-commit aplica cambios sin crear el commit.
+- --edit permite editar el mensaje.
+- Cherry-pick no dispone de opción -i.
+- Normalmente genera un nuevo hash.
+- Útil para correcciones selectivas y backports.
+
+### Rebase
+
+Reaplicar commits sobre una nueva base.
+
+```bash
+git switch feature/orders
+git rebase main
+git rebase -i main
+git rebase --continue
+git rebase --abort
+git rebase --skip
+```
+
+- Puede generar nuevos hashes.
+- No modifica la rama utilizada como base.
+- Evitar reescribir historiales compartidos.
+- Rebase interactivo: contenido conceptual, no ejecutado.
+
+### Conflictos
+
+```bash
+git status
+git ls-files -u
+git add config.py
+```
+
+Resolver el contenido antes de ejecutar git add.
+Continuar o cancelar con el comando correspondiente.
+
+### Verificaciones
+
+```bash
+git log --graph --decorate --all --oneline
+git rev-parse HEAD
+git merge-base --is-ancestor main feature/orders
+git branch -v
+git rev-list --all --count
+git fsck --full
+git status --short --branch
+```
+
+### Resultados reales
+
+Repositorio local: Hello_Git_Advanced.
+
+- Cherry-pick: 3b1c0a3 a 46d492a.
+- Rebase: 3099bd3 a e9d7974.
+- Main: 7f84c2b.
+- Develop: 3b1c0a3.
+- Feature/orders: e9d7974.
+- Seis commits alcanzables y tres ramas permanentes.
+- Diez validaciones funcionales aprobadas.
+- Conflictos provocados, cancelados y resueltos.
+- Ramas temporales eliminadas.
+- Sin remoto y con working tree limpio.
+
+Clase completada el 16/12/2026.

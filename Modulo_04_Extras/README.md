@@ -2,9 +2,9 @@
 
 ## Progreso
 
-- Clases completadas: 5/8.
-- Progreso: 62,50 %.
-- Clases restantes: 3.
+- Clases completadas: 6/8.
+- Progreso: 75 %.
+- Clases restantes: 2.
 - Estado: En curso.
 
 ## Contenido
@@ -14,7 +14,7 @@
 - [Clase 47 — Herramientas gráficas (GUI) para Git y GitHub](Clase_47_Herramientas_Graficas_GUI_Para_Git_Y_GitHub/README.md) — Completada.
 - [Clase 48 — Git y GitHub "flow"](Clase_48_Git_Y_GitHub_Flow/README.md) — Completada.
 - [Clase 49 — Ejemplo Gitflow](Clase_49_Ejemplo_Gitflow/README.md) — Completada.
-- Clase 50 — "git cherry-pick" y "git rebase" — Pendiente.
+- [Clase 50 — "git cherry-pick" y "git rebase"](Clase_50_Git_Cherry_Pick_Y_Git_Rebase/README.md) — Completada.
 - Clase 51 — GitHub Pages y Actions — Pendiente.
 - Clase 52 — Test de conocimientos: Extra — Pendiente.
 
@@ -26,4 +26,4 @@
 - Aprender cherry-pick y rebase.
 - Introducir GitHub Pages y GitHub Actions.
 
-Próxima clase: 50 — "git cherry-pick" y "git rebase".
+Próxima clase: 51 — GitHub Pages y Actions.
