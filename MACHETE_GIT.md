@@ -2074,3 +2074,56 @@ Sin ejecución de workflows propios.
 
 Progreso del módulo: 5/7 clases (71,43 %).
 Progreso general: 57/64 clases (89,06 %).
+
+## Clase 58 — Ejecución de GitHub Actions
+
+### Ciclo de ejecución
+
+```text
+Evento -> Workflow -> Runner -> Jobs -> Steps -> Resultado
+```
+
+- Queued: esperando ejecución.
+- In progress: ejecución en curso.
+- Success: ejecución exitosa.
+- Failure: ejecución con errores.
+- Cancelled: ejecución cancelada.
+- Skipped: ejecución omitida.
+
+### Supervisión
+
+Desde la pestaña Actions:
+
+- Summary: resumen de la ejecución.
+- Jobs: trabajos y pasos.
+- Logs: salida de comandos y diagnóstico.
+- Usage: tiempo de ejecución y tiempo facturable.
+- Workflow file: configuración YAML.
+- Re-run all jobs: repetir los trabajos.
+
+### Ejemplo Stats de MoureDev
+
+```bash
+python ./Roadmap/stats.py
+```
+
+El workflow configura Python, ejecuta el script,
+actualiza `Roadmap/stats.json` y publica los cambios
+mediante un commit automático.
+
+### Conceptos importantes
+
+- Los steps de un job se ejecutan secuencialmente.
+- Los logs permiten localizar errores.
+- Los runners alojados por GitHub no dependen
+  de nuestra computadora local.
+- Los archivos generados no se conservan
+  automáticamente en el repositorio.
+- Los cambios persistentes requieren un mecanismo
+  de almacenamiento o publicación.
+- Un workflow exitoso no garantiza por sí solo
+  que toda la aplicación funcione correctamente.
+- GitHub Actions permite automatizar tests,
+  validaciones y tareas de CI/CD.
+
+Demostración analizada; no se ejecutó un workflow propio.

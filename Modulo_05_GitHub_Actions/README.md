@@ -3,9 +3,9 @@
 ## Progreso
 
 - Inicio: 16/12/2026.
-- Clases completadas: 5/7.
-- Progreso: 71,43 %.
-- Clases restantes: 2.
+- Clases completadas: 6/7.
+- Progreso: 85,71 %.
+- Clases restantes: 1.
 - Estado: En curso.
 
 ## Contenido
@@ -17,6 +17,8 @@
 - [Clase 56 — Creación de actions](Clase_56_Creacion_Actions/README.md) — Completada.
 
 - [Clase 57 — Uso de "actions"](Clase_57_Uso_Actions/README.md) — Completada.
+
+- [Clase 58 — Ejecución "actions"](Clase_58_Ejecucion_Actions/README.md) — Completada.
 
 ## Objetivos
 
@@ -32,4 +34,4 @@
 - [Documentación oficial](https://docs.github.com/es/actions)
 - [Workflow de estadísticas de MoureDev](https://github.com/mouredev/roadmap-retos-programacion/blob/main/.github/workflows/stats.yml)
 
-Próxima clase: 58.
+Próxima clase: 59.
