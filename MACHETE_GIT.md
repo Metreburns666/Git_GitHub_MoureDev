@@ -1204,3 +1204,48 @@ git pull origin main
 - PR #5399: OPEN, MERGEABLE, CLEAN.
 - No se generaron commits nuevos ni se descartaron cambios.
 - Directorio de trabajo limpio.
+
+## Clase 44 — Test de conocimientos: GitHub (parte 2)
+
+Resultado oficial: 10/10 (100 %), aprobado el 16/12/2026.
+
+| Comando o concepto | Función |
+|---|---|
+| `git fetch origin` | Descargar cambios sin integrarlos. |
+| `git pull origin main` | Descargar e integrar cambios. |
+| `git clone URL` | Crear una copia local del repositorio. |
+| `git push origin main` | Publicar commits locales. |
+| `git remote add nombre URL` | Configurar un remoto adicional. |
+| `git remote -v` | Consultar remotos configurados. |
+| Fork | Copia vinculada al repositorio original en GitHub. |
+| Pull Request | Propuesta de revisión e integración de cambios. |
+| `git merge upstream/main` | Integrar cambios del proyecto original. |
+| `git merge --continue` | Finalizar un merge tras resolver conflictos. |
+| `git rebase --continue` | Continuar un rebase tras resolver conflictos. |
+
+### Sincronización de un fork
+
+```bash
+git switch main
+git fetch upstream
+git merge upstream/main
+git push origin main
+```
+
+### Resolución de conflictos
+
+1. Identificar los archivos afectados con `git status`.
+2. Resolver manualmente las diferencias.
+3. Revisar el resultado.
+4. Marcar los archivos resueltos con `git add`.
+5. Continuar el merge o rebase correspondiente.
+
+### Resultados acumulados
+
+- Clase 13: 10/10.
+- Clase 25: 10/10.
+- Clase 34: 10/10.
+- Clase 44: 10/10.
+- Total: 40/40 (100 %).
+- Módulo 03 finalizado: 19/19 clases.
+- Progreso general: 44/64 (68,75 %).

@@ -1,10 +1,12 @@
 # Módulo 03 — GitHub
 
-Progreso: 18/19 (94,74 %).
+Progreso: 19/19 (100 %).
 
-Estado: En curso.
+Estado: Completado.
 
 Fecha de inicio: 14/12/2026.
+
+Fecha de finalización: 16/12/2026.
 
 ## Objetivo
 
@@ -36,6 +38,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 - [Clase 43 — Sincronización de un Fork en GitHub](Clase_43_Sincronizacion_De_Un_Fork_En_GitHub/README.md) — Completada
 
+- [Clase 44 — Test de conocimientos: GitHub (parte 2)](Clase_44_Test_GitHub_Parte_2/README.md) — Completada (10/10)
+
 ## Recursos
 
 - [GitHub](https://github.com/)
@@ -44,8 +48,16 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 18/19.
-- Clases restantes: 1.
-- Progreso: 94,74 %.
+- Clases completadas: 19/19.
+- Clases restantes: 0.
+- Progreso: 100 %.
 
-Próxima clase: 44 — Test de conocimientos: GitHub (parte 2).
+## Evaluaciones
+
+- Clase 34 — GitHub (parte 1): 10/10 (100 %).
+- Clase 44 — GitHub (parte 2): 10/10 (100 %).
+- Resultado acumulado del módulo: 20/20 (100 %).
+
+Módulo completado correctamente.
+
+Próxima clase: 45 — Módulo 04: Extras.
