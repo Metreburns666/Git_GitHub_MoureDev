@@ -1512,3 +1512,104 @@ Clase teórica completada. Los comandos se documentaron
 como referencia y no como operaciones ejecutadas.
 
 Práctica reservada para la clase 49.
+
+## Clase 49 — Ejemplo Gitflow
+
+### Instalación e inicialización
+
+```bash
+sudo apt update
+sudo apt install -y git-flow
+git flow version
+git flow init -d
+git config --local gitflow.prefix.versiontag v
+git config --local --get-regexp '^gitflow\.'
+```
+
+### Ciclos de trabajo
+
+```bash
+# Funcionalidad desde develop.
+git flow feature start discounts
+git flow feature list
+git flow feature finish discounts
+
+# Corrección durante el desarrollo (AVH).
+git flow bugfix start discount-validation
+git flow bugfix finish discount-validation
+
+# Lanzamiento desde develop.
+git flow release start 1.0.0
+git flow release list
+git flow release finish -m "Version estable 1.0.0" 1.0.0
+
+# Corrección urgente desde main.
+git flow hotfix start 1.0.1
+git flow hotfix list
+git flow hotfix finish -m "Correccion 1.0.1" 1.0.1
+
+# Mantenimiento de una versión anterior.
+git flow support start 0.1.x v0.1.0
+git flow support list
+git tag -a v0.1.1 -m "Version de mantenimiento 0.1.1"
+```
+
+Realizar los cambios, pruebas y commits necesarios
+entre las operaciones start y finish.
+
+### Origen y destino de ramas
+
+| Rama | Origen | Destino |
+|---|---|---|
+| feature/ | develop | develop |
+| bugfix/ | develop | develop |
+| release/ | develop | main y develop |
+| hotfix/ | main | main y develop |
+| support/ | Versión anterior | Independiente |
+
+### Conceptos importantes
+
+- Merge commit: integración con múltiples padres.
+- Fast-forward: avance de una referencia sin merge commit.
+- Back-merge: reincorporación de cambios a desarrollo.
+- Backport: adaptación de una corrección a una versión antigua.
+- MAJOR.MINOR.PATCH: formato de versionado semántico.
+- CHANGELOG.md: historial de cambios por versión.
+- Una rama support no requiere un ciclo finish.
+- Finalizar una rama no implica desplegar ni publicar.
+
+### Verificaciones
+
+```bash
+git branch -vv
+git tag -n
+git tree
+git status
+git fsck --full
+git show main:VERSION
+git show develop:VERSION
+git diff --exit-code main develop
+git merge-base --is-ancestor main develop
+git rev-list --all --count
+python3 -m unittest -v
+```
+
+### Resultados de la práctica
+
+Repositorio local: Hello_GitFlow.
+
+- GitFlow 1.12.3 AVH Edition.
+- Doce commits y cuatro etiquetas anotadas.
+- Tres ramas permanentes.
+- Main y develop: versión 1.0.1, dieciséis pruebas.
+- Support/0.1.x: versión 0.1.1, ocho pruebas.
+- Cuarenta ejecuciones de pruebas aprobadas en auditoría.
+- Feature integrada mediante merge commit.
+- Bugfix integrado mediante fast-forward.
+- Release y hotfix integrados con back-merge.
+- Support independiente mediante backport manual.
+- Sin ramas temporales pendientes.
+- Sin remoto configurado.
+- Working tree limpio.
+
+Clase práctica completada el 16/12/2026.

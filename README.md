@@ -3,9 +3,9 @@
 Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 
 - Inicio: 10/12/2026.
-- Clases completadas: 48/64.
-- Progreso: 75,00 %.
-- Clases restantes: 16.
+- Clases completadas: 49/64.
+- Progreso: 76,56 %.
+- Clases restantes: 15.
 - Módulos completados: 3/6.
 
 ## Temario y progreso
@@ -15,7 +15,7 @@ Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 | [01 — Bienvenida](Modulo_01_Bienvenida/README.md) | 1/1 | 100 % |
 | [02 — Git](Modulo_02_Git/README.md) | 24/24 | 100 % |
 | [03 — GitHub](Modulo_03_GitHub/README.md) | 19/19 | 100 % |
-| 04 — Extras | 4/8 | 50,00 % |
+| 04 — Extras | 5/8 | 62,50 % |
 | 05 — GitHub Actions | 0/7 | 0 % |
 | 06 — Evaluación | 0/5 | 0 % |
 
@@ -25,7 +25,7 @@ Windows 11, Ubuntu mediante WSL, Warp, GNU Bash 5.3.9, VS Code, Git 2.53.0 y Git
 
 ## Metodología
 
-Este repositorio contiene documentación personal; las prácticas se mantienen separadas en `Hello_Git`. Se documentan contenidos oficiales, comandos demostrados y ejecutados, y resultados reales. Desde la clase 09 se documenta cada clase al finalizarla, con commit, push y seguimiento en Notion cuando corresponda.
+Este repositorio contiene documentación personal; las prácticas se mantienen separadas en repositorios como `Hello_Git` y `Hello_GitFlow`. Se documentan contenidos oficiales, comandos demostrados y ejecutados, y resultados reales. Desde la clase 09 se documenta cada clase al finalizarla, con commit, push y seguimiento en Notion cuando corresponda.
 
 ## Recursos
 
@@ -40,7 +40,7 @@ Módulo 02 — Git finalizado el 11/12/2026.
 
 Módulo 03 — GitHub finalizado el 16/12/2026.
 
-Próxima clase: 49 — Ejemplo Gitflow.
+Próxima clase: 50 — "git cherry-pick" y "git rebase".
 
 ### Módulo 04 — Extras
 
