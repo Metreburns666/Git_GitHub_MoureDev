@@ -1049,3 +1049,27 @@ gh api repos/mouredev/hello-git/compare/main...Metreburns666:main --jq '{status,
 ```
 
 Resultado: ahead 1, behind 0; HEAD 1c8d989a. Fork actualizado. No se ejecutó Sync fork ni se creó un Pull Request.
+
+## Clase 40 — Pull Request (PR) en GitHub
+
+- Issue: registra tareas, errores o propuestas.
+- PR: propone integrar cambios de una rama head en una rama base.
+- Code Review: revisión, comentarios, aprobación o solicitud de cambios.
+- Open, Closed y Merged: estados de una PR.
+- Sin conflictos no significa aprobada ni integrada.
+- Closes #25: vincula una Issue para cerrarla al integrar en la rama predeterminada.
+
+```bash
+# Crear una rama de contribución desde el original actualizado
+git fetch git@github.com:mouredev/hello-git.git main
+git switch -c contribution/hello FETCH_HEAD
+
+# Revisar y publicar la contribución
+git diff --check
+git add -- hello.md
+git diff --cached --check
+git commit -m "Add Metreburns666 to hello.md"
+git push -u origin contribution/hello
+```
+
+Práctica: PR #5399 creada mediante GitHub web, commit 73758c15, una inserción en hello.md, sin conflictos al abrirla. Integración pendiente. main del Fork conserva su práctica anterior.
