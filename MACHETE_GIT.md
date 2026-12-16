@@ -1851,3 +1851,59 @@ Clase introductoria completada el 16/12/2026.
 Sin ejecución de workflows propios.
 
 Progreso general: 53/64 clases (82,81 %).
+
+---
+
+## Clase 54 — Primeros pasos GitHub Actions
+
+### Filosofía de uso
+
+- Automatización de tareas del ciclo de vida del software.
+- Aplicable a proyectos personales, open source y empresas.
+- Reducción de tareas manuales y repetitivas.
+- Validaciones automáticas e integración continua.
+
+### Tipos de runners
+
+| Runner | Administración |
+|---|---|
+| GitHub-hosted | Infraestructura administrada por GitHub. |
+| Self-hosted | Infraestructura administrada por el usuario. |
+
+Sistemas operativos habituales: Linux, Windows y macOS.
+
+### Costes
+
+- Repositorios públicos: runners estándar gratuitos.
+- Repositorios privados: cuotas según el plan.
+- Consumo adicional: posibles costes.
+- Consultar las tarifas y condiciones oficiales vigentes.
+- Evitar ejecuciones innecesarias.
+
+### Aplicación profesional
+
+Flujo conceptual de CI para Python Backend:
+
+```text
+Push / Pull Request
+        |
+        v
+Configurar Python
+        |
+        v
+Instalar dependencias
+        |
+        v
+Validar codigo
+        |
+        v
+Ejecutar tests
+        |
+        v
+Resultado
+```
+
+Clase teórica completada el 16/12/2026.
+Sin ejecución de workflows propios.
+
+Progreso general: 54/64 clases (84,38 %).

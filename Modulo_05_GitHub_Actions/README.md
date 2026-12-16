@@ -3,14 +3,15 @@
 ## Progreso
 
 - Inicio: 16/12/2026.
-- Clases completadas: 1/7.
-- Progreso: 14,29 %.
-- Clases restantes: 6.
+- Clases completadas: 2/7.
+- Progreso: 28,57 %.
+- Clases restantes: 5.
 - Estado: En curso.
 
 ## Contenido
 
 - [Clase 53 — Introducción a GitHub Actions](Clase_53_Introduccion_A_GitHub_Actions/README.md) — Completada.
+- [Clase 54 — Primeros pasos GitHub Actions](Clase_54_Primeros_Pasos_GitHub_Actions/README.md) — Completada.
 
 ## Objetivos
 
@@ -26,4 +27,4 @@
 - [Documentación oficial](https://docs.github.com/es/actions)
 - [Workflow de estadísticas de MoureDev](https://github.com/mouredev/roadmap-retos-programacion/blob/main/.github/workflows/stats.yml)
 
-Próxima clase: 54.
+Próxima clase: 55.
