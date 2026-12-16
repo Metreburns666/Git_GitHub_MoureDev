@@ -1089,3 +1089,55 @@ gh pr diff 5399 --repo mouredev/hello-git
 ```
 
 Práctica verificada: PR #5399, commit 73758c15, OPEN, MERGEABLE, una inserción en hello.md y ninguna eliminación. Revisión e integración pendientes. Ejercicio ya realizado entre las clases 38 y 40; no se duplicó.
+
+## Clase 42 — Resolución de conflictos en GitHub
+
+- Conflicto: Git no puede combinar automáticamente cambios incompatibles.
+- Modificar el mismo archivo no implica necesariamente un conflicto.
+- Los marcadores delimitan las versiones incompatibles.
+- Resolver puede significar conservar una versión, ambas o una nueva.
+- Resolve conflicts: abre el editor web de GitHub.
+- Accept current change: conserva el cambio actual.
+- Accept incoming change: conserva el cambio entrante.
+- Accept both changes: conserva ambas versiones.
+- Mark as resolved: marca el archivo como resuelto.
+- Commit merge: registra la resolución en la rama de origen.
+- Merge pull request: integra la propuesta en la rama de destino.
+- Un PR sin conflictos no está necesariamente aprobado.
+- Los conflictos complejos pueden requerir resolución local.
+
+### Marcadores
+
+```text
+    <<<<<<< rama-actual
+Cambio actual
+    =======
+Cambio entrante
+    >>>>>>> otra-rama
+```
+
+### Comandos practicados
+
+```bash
+git switch -c clase42/base
+git branch clase42/contribucion
+git switch clase42/contribucion
+git push -u origin clase42/base clase42/contribucion
+git fetch origin
+git merge --ff-only origin/clase42/contribucion
+git merge --ff-only origin/clase42/base
+git switch main
+git log --graph --oneline --decorate -12 --all
+gh pr view 1 --repo Metreburns666/Hello_Git --json state,mergeCommit
+```
+
+### Resultado real
+
+- PR privado #1: MERGED.
+- Archivo: conflicto_clase42.md.
+- Resolución manual: Estado: aprobado tras revision.
+- Commit de resolución: 3b90cf6.
+- Commit de integración: 1621105.
+- Tres ramas sincronizadas mediante fast-forward.
+- main intacta en cdeff1b.
+- PR original #5399: OPEN, MERGEABLE, CLEAN.
