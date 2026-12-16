@@ -1789,3 +1789,65 @@ Módulo 04 finalizado: 8/8 clases (100 %).
 Progreso general: 52/64 clases (81,25 %).
 
 Próximo módulo: 05 — GitHub Actions.
+
+---
+
+## Clase 53 — Introducción a GitHub Actions
+
+### Conceptos esenciales
+
+- Workflow: flujo de trabajo automatizado.
+- Event: evento desencadenante.
+- Job: conjunto de pasos.
+- Step: paso individual.
+- Runner: entorno de ejecución.
+- Action: componente reutilizable.
+- YAML: formato de configuración.
+
+Ubicación de los workflows:
+
+```text
+.github/workflows/
+```
+
+### Eventos
+
+- push: subida de cambios.
+- pull_request: propuesta de integración.
+- workflow_dispatch: ejecución manual.
+- schedule: ejecución programada.
+
+### Programación mediante cron
+
+```yaml
+on:
+  schedule:
+    - cron: '0 0 * * *'
+```
+
+Programa una ejecución diaria a las 00:00 UTC.
+
+### Ejemplo real: Stats de MoureDev
+
+- Runner: ubuntu-latest.
+- Checkout: actions/checkout@v4.
+- Python: actions/setup-python@v5.
+- Versión de Python: 3.11.
+- Script: python ./Roadmap/stats.py.
+- Commit automático: git-auto-commit-action@v5.
+- Permiso de escritura: contents: write.
+
+El job está condicionado al repositorio original y la rama main.
+
+### Aplicaciones profesionales
+
+- Pruebas automatizadas.
+- Validaciones de código.
+- Integración continua.
+- Construcción de imágenes Docker.
+- Automatización de despliegues.
+
+Clase introductoria completada el 16/12/2026.
+Sin ejecución de workflows propios.
+
+Progreso general: 53/64 clases (82,81 %).
