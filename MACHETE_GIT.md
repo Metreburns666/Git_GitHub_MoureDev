@@ -1963,3 +1963,46 @@ Sin ejecución de workflows propios.
 
 Progreso del módulo: 3/7 clases (42,86 %).
 Progreso general: 55/64 clases (85,94 %).
+
+---
+
+## Clase 56 — Creación de "actions"
+
+### Flujo de creación
+
+1. Crear un archivo YAML en `.github/workflows/`.
+2. Definir eventos, jobs, runners y steps.
+3. Guardar los cambios mediante un commit.
+4. Consultar las ejecuciones desde Actions.
+
+### Sintaxis complementaria
+
+| Elemento | Función |
+|---|---|
+| if | Condición de ejecución. |
+| uses | Action reutilizable. |
+| with | Parámetros de una action. |
+| run | Ejecución de comandos. |
+| permissions | Permisos del token. |
+| contents: write | Permiso de escritura de contenidos. |
+
+### Workflow Stats de MoureDev
+
+- Evento: schedule.
+- Cron: `0 0 * * *` (00:00 UTC diariamente).
+- Condición: repositorio original y rama main.
+- Runner: ubuntu-latest.
+- Checkout: actions/checkout@v4.
+- Python: actions/setup-python@v5.
+- Versión: Python 3.11.
+- Comando: `python ./Roadmap/stats.py`.
+- Commit y push: stefanzweifel/git-auto-commit-action@v5.
+
+Workflow: flujo completo de automatización.
+Action: componente reutilizable dentro de un step.
+
+Clase teórica y demostrativa completada el 16/12/2026.
+Sin creación ni ejecución de workflows propios.
+
+Progreso del módulo: 4/7 clases (57,14 %).
+Progreso general: 56/64 clases (87,50 %).
