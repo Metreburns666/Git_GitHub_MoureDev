@@ -1,6 +1,6 @@
 # Módulo 03 — GitHub
 
-Progreso: 17/19 (89,47 %).
+Progreso: 18/19 (94,74 %).
 
 Estado: En curso.
 
@@ -34,6 +34,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 - [Clase 42 — Resolución de conflictos en GitHub](Clase_42_Resolucion_De_Conflictos_En_GitHub/README.md) — Completada
 
+- [Clase 43 — Sincronización de un Fork en GitHub](Clase_43_Sincronizacion_De_Un_Fork_En_GitHub/README.md) — Completada
+
 ## Recursos
 
 - [GitHub](https://github.com/)
@@ -42,8 +44,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 17/19.
-- Clases restantes: 2.
-- Progreso: 89,47 %.
+- Clases completadas: 18/19.
+- Clases restantes: 1.
+- Progreso: 94,74 %.
 
-Próxima clase: 43 — Sincronización de un Fork en GitHub.
+Próxima clase: 44 — Test de conocimientos: GitHub (parte 2).

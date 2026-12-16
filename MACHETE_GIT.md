@@ -1141,3 +1141,66 @@ gh pr view 1 --repo Metreburns666/Hello_Git --json state,mergeCommit
 - Tres ramas sincronizadas mediante fast-forward.
 - main intacta en cdeff1b.
 - PR original #5399: OPEN, MERGEABLE, CLEAN.
+
+## Clase 43 — Sincronización de un Fork en GitHub
+
+- origin: remoto de nuestro Fork.
+- upstream: remoto del repositorio original.
+- remote add: registra un remoto sin descargar cambios.
+- fetch: descarga objetos y actualiza referencias remotas.
+- merge: integra cambios en la rama local activa.
+- push: publica commits locales en el remoto seleccionado.
+- Sync fork: sincroniza el Fork remoto desde GitHub.
+- Después de actualizar el Fork remoto, git pull permite
+  incorporar sus cambios al repositorio local.
+- Un Fork actualizado puede conservar commits propios.
+- Ahead: commits exclusivos de nuestra rama.
+- Behind: commits pendientes del original.
+
+### Configuración y sincronización
+
+```bash
+git remote -v
+git remote add upstream git@github.com:mouredev/hello-git.git
+git fetch upstream
+git switch main
+git merge upstream/main
+git push origin main
+```
+
+### Comparación y verificación
+
+```bash
+git rev-list --left-right --count main...upstream/main
+git rev-list --left-right --count main...origin/main
+git log --oneline upstream/main..main
+git log --oneline main..upstream/main
+git merge-base --is-ancestor upstream/main main
+git branch -vv
+git status
+```
+
+### Método alternativo desde GitHub
+
+Sync fork, Update branch si corresponde, y posteriormente:
+
+```bash
+git switch main
+git pull origin main
+```
+
+### Resultado real
+
+- Repositorio: Hello_Git_Fork.
+- Upstream configurado mediante SSH.
+- Referencias descargadas: upstream/main y upstream/nftorres-main.
+- Main respecto a upstream/main: 1 0.
+- Main respecto a origin/main: 0 0.
+- Merge: Already up to date.
+- Push: Everything up-to-date.
+- Sync fork: No new commits to fetch.
+- Main conserva el commit 1c8d989a.
+- Contribution/hello conserva el commit 73758c15.
+- PR #5399: OPEN, MERGEABLE, CLEAN.
+- No se generaron commits nuevos ni se descartaron cambios.
+- Directorio de trabajo limpio.
