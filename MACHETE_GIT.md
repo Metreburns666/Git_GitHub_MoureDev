@@ -1031,3 +1031,21 @@ Resultado práctico:
 - Fork: permisos ADMIN; push exitoso.
 - Commit publicado: 1c8d989a.
 - Repositorio original y Hello_Git intactos.
+
+## Clase 39 — Flujo colaborativo en GitHub
+
+- Ahead: commits exclusivos del Fork.
+- Behind: commits pendientes de incorporar desde el original.
+- Sync fork: original hacia Fork.
+- Contribute / Pull Request: propuesta de integración hacia el original.
+- git pull: remoto hacia rama local, con integración.
+- git push: commits locales hacia el remoto.
+
+```bash
+git status
+git remote -v
+git fetch origin main
+gh api repos/mouredev/hello-git/compare/main...Metreburns666:main --jq '{status, ahead_by, behind_by}'
+```
+
+Resultado: ahead 1, behind 0; HEAD 1c8d989a. Fork actualizado. No se ejecutó Sync fork ni se creó un Pull Request.

@@ -1,6 +1,6 @@
 # Módulo 03 — GitHub
 
-Progreso: 13/19 (68,42 %).
+Progreso: 14/19 (73,68 %).
 
 Estado: En curso.
 
@@ -26,7 +26,7 @@ gestionar proyectos y colaborar con otros desarrolladores.
 - [Clase 36 — "git clone"](Clase_36_Git_Clone/README.md) — Completada
 - [Clase 37 — "git push"](Clase_37_Git_Push/README.md) — Completada
 - [Clase 38 — "Fork" en GitHub](Clase_38_Fork_En_GitHub/README.md) — Completada
-- Clase 39 — Flujo colaborativo en GitHub — Pendiente
+- [Clase 39 — Flujo colaborativo en GitHub](Clase_39_Flujo_Colaborativo_En_GitHub/README.md) — Completada
 
 ## Recursos
 
@@ -36,8 +36,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 13/19.
-- Clases restantes: 6.
-- Progreso: 68,42 %.
+- Clases completadas: 14/19.
+- Clases restantes: 5.
+- Progreso: 73,68 %.
 
-Próxima clase: 39 — Flujo colaborativo en GitHub.
+Próxima clase: 40.
