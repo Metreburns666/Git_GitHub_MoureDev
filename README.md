@@ -3,10 +3,12 @@
 Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 
 - Inicio: 10/12/2026.
-- Clases completadas: 58/64.
-- Progreso: 90,63 %.
-- Clases restantes: 6.
-- Módulos completados: 4/6.
+- Finalización: 16/12/2026.
+- Estado: Finalizado y certificado.
+- Clases completadas: 64/64.
+- Progreso: 100 %.
+- Clases restantes: 0.
+- Módulos completados: 6/6.
 
 ## Temario y progreso
 
@@ -16,8 +18,8 @@ Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
 | [02 — Git](Modulo_02_Git/README.md) | 24/24 | 100 % |
 | [03 — GitHub](Modulo_03_GitHub/README.md) | 19/19 | 100 % |
 | [04 — Extras](Modulo_04_Extras/README.md) | 8/8 | 100 % |
-| [05 — GitHub Actions](Modulo_05_GitHub_Actions/README.md) | 6/7 | 85,71 % |
-| 06 — Evaluación | 0/5 | 0 % |
+| [05 — GitHub Actions](Modulo_05_GitHub_Actions/README.md) | 7/7 | 100 % |
+| [06 — Evaluación](Modulo_06_Evaluacion/README.md) | 5/5 | 100 % |
 
 ## Entorno
 
@@ -42,7 +44,9 @@ Módulo 03 — GitHub finalizado el 16/12/2026.
 
 Módulo 04 — Extras finalizado el 16/12/2026.
 
-Próxima clase: 59 — Módulo 05: GitHub Actions.
+Módulo 05 — GitHub Actions finalizado el 16/12/2026.
+
+Módulo 06 — Evaluación finalizado el 16/12/2026.
 
 ### Módulo 04 — Extras
 
@@ -51,3 +55,58 @@ Próxima clase: 59 — Módulo 05: GitHub Actions.
 ### Módulo 05 — GitHub Actions
 
 - [Documentación del módulo 05](Modulo_05_GitHub_Actions/README.md)
+
+
+### Módulo 06 — Evaluación
+
+- [Documentación del módulo 06](Modulo_06_Evaluacion/README.md)
+
+## Resultados finales
+
+| Evaluación | Aciertos | Resultado |
+|---|---:|---:|
+| Git — Parte 1 | 10/10 | 100 % |
+| Git — Parte 2 | 10/10 | 100 % |
+| GitHub — Parte 1 | 10/10 | 100 % |
+| GitHub — Parte 2 | 10/10 | 100 % |
+| Extras | 10/10 | 100 % |
+| GitHub Actions | 10/10 | 100 % |
+| Examen final | 28/30 | 93 % |
+| Total acumulado | 88/90 | 97,78 % |
+
+El rendimiento acumulado es un cálculo personal y no una
+calificación oficial adicional.
+
+## Competencias adquiridas
+
+- Control de versiones distribuido.
+- Gestión de ramas, commits y etiquetas.
+- Resolución de conflictos.
+- Repositorios locales y remotos.
+- Autenticación SSH.
+- Forks, Pull Requests y colaboración.
+- GitHub CLI.
+- Markdown y documentación técnica.
+- GitFlow y GitHub Flow.
+- Cherry-pick y rebase.
+- GitHub Pages.
+- Fundamentos de GitHub Actions y CI/CD.
+
+## Certificación oficial
+
+Certificado emitido por MoureDev Campus el 16/12/2026.
+
+[Consultar certificado de finalización](Certificado/Certificado_Git_GitHub_MoureDev.pdf)
+
+## Cierre académico
+
+Curso completado en siete días naturales, del 10 al 16
+de diciembre de 2026.
+
+- 64 clases completadas.
+- 6 módulos finalizados.
+- 7 evaluaciones aprobadas.
+- Certificación oficial obtenida.
+
+Próximo objetivo personal: aplicar estos conocimientos
+en proyectos profesionales de Python Backend.

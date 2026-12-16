@@ -2127,3 +2127,150 @@ mediante un commit automático.
   validaciones y tareas de CI/CD.
 
 Demostración analizada; no se ejecutó un workflow propio.
+
+
+---
+
+## Clase 59 — Test de conocimientos: GitHub Actions
+
+| Concepto | Función |
+|---|---|
+| schedule | Ejecución programada. |
+| runs-on | Selección del runner. |
+| actions/checkout | Obtener el código. |
+| actions/setup-python | Configurar Python. |
+| python-version | Seleccionar versión de Python. |
+| .github/workflows/ | Ubicación de workflows. |
+| Marketplace | Actions reutilizables. |
+| contents: write | Permiso de escritura. |
+| if | Condición de ejecución. |
+| commit_message | Mensaje de commit automático. |
+
+Resultado: 10/10 (100 %).
+
+Módulo 05 finalizado: 7/7 clases.
+Tests acumulados: 60/60.
+
+---
+
+## Clase 60 — Otros comandos
+
+| Comando | Función |
+|---|---|
+| `git blame archivo.py` | Investigar el origen de cada línea. |
+| `git revert HASH` | Revertir cambios mediante un nuevo commit. |
+| `git archive --format=zip --output=proyecto.zip HEAD` | Exportar archivos versionados. |
+| `git clean -nd` | Previsualizar eliminaciones. |
+| `git clean -fd` | Eliminar archivos y directorios no rastreados. |
+| `git diff --staged` | Revisar cambios preparados. |
+| `git diff --cached` | Equivalente a --staged. |
+| `git log --follow -- archivo.py` | Historial de un archivo. |
+| `git show HEAD~1:archivo.py` | Consultar una versión anterior. |
+| `git log --grep="texto"` | Buscar mensajes de commits. |
+| `git shortlog -sn HEAD` | Resumir commits por autor. |
+| `git bisect` | Localizar el commit que introdujo un error. |
+| `git restore` | Restaurar archivos o el índice. |
+| `git submodule` | Gestionar repositorios vinculados. |
+| `git commit --amend` | Modificar el último commit. |
+
+### Git bisect
+
+```bash
+git bisect start
+git bisect bad
+git bisect good HASH
+git bisect good
+git bisect bad
+git bisect reset
+```
+
+Marcar cada revisión según el resultado de las pruebas.
+
+### Precauciones
+
+- Simular git clean antes de eliminar archivos.
+- Preferir revert para deshacer cambios compartidos.
+- Evitar reescribir historiales publicados sin coordinación.
+- No confundir archivos ignorados con archivos no rastreados.
+
+Comandos estudiados como referencia, no ejecutados en esta clase.
+
+---
+
+## Clase 61 — Buenas prácticas
+
+- Repositorios organizados y documentados.
+- Ramas para funcionalidades y correcciones.
+- Commits atómicos y mensajes descriptivos.
+- Historial comprensible.
+- Tags para versiones.
+- Revisión de código y resolución cuidadosa de conflictos.
+- Push regular y copias de seguridad.
+- README y licencias apropiadas.
+- Pull Requests, Issues, labels y milestones.
+- Colaboración y aprendizaje continuo.
+- Protección de credenciales.
+- Pruebas automatizadas y CI/CD.
+
+### Revisión previa al commit
+
+```bash
+git status
+git diff
+git diff --cached
+git diff --cached --check
+```
+
+---
+
+## Clase 62 — Despedida
+
+Cierre formativo y continuidad del aprendizaje.
+Sin comandos nuevos.
+
+---
+
+## Clase 63 — Examen final
+
+- Resultado oficial: 93 %.
+- Respuestas correctas: 28/30.
+- Respuestas incorrectas: 2.
+- Estado: Aprobado.
+
+### Refuerzo
+
+```bash
+git config --global init.defaultBranch main
+git init -b main
+git branch -m main
+ssh -T git@github.com
+```
+
+Diferenciar la configuración de la rama inicial, la
+inicialización de un repositorio y el renombramiento de ramas.
+
+SSH autentica mediante claves criptográficas y permite
+establecer conexiones seguras con GitHub.
+
+---
+
+## Clase 64 — Encuesta
+
+Actividad de cierre sin comandos técnicos nuevos.
+
+---
+
+## Cierre definitivo del curso
+
+- Inicio: 10/12/2026.
+- Finalización: 16/12/2026.
+- Clases: 64/64 (100 %).
+- Módulos: 6/6 (100 %).
+- Tests por módulo: 60/60 (100 %).
+- Examen final: 28/30 (93 % oficial).
+- Evaluaciones aprobadas: 7/7.
+- Respuestas correctas acumuladas: 88/90.
+- Rendimiento acumulado: 97,78 %.
+- Certificación oficial obtenida.
+
+[Certificado oficial](Certificado/Certificado_Git_GitHub_MoureDev.pdf)
