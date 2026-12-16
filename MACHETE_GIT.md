@@ -1321,3 +1321,50 @@ GitHub restringe HTML y JavaScript por seguridad.
 
 Documentación oficial:
 https://docs.github.com/es/get-started/writing-on-github
+
+## Clase 46 — Ejercicio práctico Markdown
+
+Repaso de las 23 consignas oficiales y sus soluciones.
+
+### Referencia rápida
+
+| Elemento | Sintaxis |
+|---|---|
+| Encabezado | `# Título` |
+| Negrita | `**texto**` |
+| Cursiva | `*texto*` |
+| Negrita y cursiva | `***texto***` |
+| Subrayado | `<ins>texto</ins>` |
+| Subíndice | `<sub>texto</sub>` |
+| Superíndice | `<sup>texto</sup>` |
+| Enlace | `[texto](url)` |
+| Imagen | `![alt](url)` |
+| Imagen enlazada | `[![alt](imagen)](url)` |
+| Cita | `> texto` |
+| Lista desordenada | `- elemento` |
+| Lista ordenada | `1. elemento` |
+| Lista anidada | Indentación |
+| Código en línea | Backticks |
+| Bloque de código | Triple backtick |
+| Tabla | Barras verticales y separadores |
+| HTML | Etiquetas compatibles con el renderizador |
+
+### Ejemplo de bloque de código
+
+```python
+def health_check():
+    return {"status": "ok"}
+```
+
+### Buenas prácticas
+
+- Utilizar encabezados con una jerarquía coherente.
+- Incluir texto alternativo en las imágenes.
+- Identificar el lenguaje de los bloques de código.
+- Priorizar Markdown frente a HTML cuando sea suficiente.
+- Revisar el resultado renderizado antes de publicar.
+- Documentar instrucciones reproducibles y ejemplos útiles.
+
+Actividad completada mediante revisión del material
+oficial y aprovechamiento de la experiencia práctica
+previa. No se repitieron individualmente los ejercicios.
