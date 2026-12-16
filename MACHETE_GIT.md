@@ -1747,3 +1747,45 @@ Eventos habituales:
 
 Clase teórica completada el 16/12/2026.
 Sin prácticas adicionales.
+
+---
+
+## Clase 52 — Test de conocimientos: Extra
+
+### Repaso del módulo 04
+
+| Concepto | Utilidad |
+|---|---|
+| Markdown | Documentación de proyectos |
+| GUI | Gestión visual de repositorios |
+| Gitflow | Organización de ramas y versiones |
+| Cherry-pick | Aplicación selectiva de commits |
+| Rebase | Reaplicación de commits sobre otra base |
+| Rebase interactivo | Edición y reorganización del historial |
+| GitHub Pages | Publicación de sitios estáticos |
+| GitHub Actions | Automatización mediante workflows |
+
+### Comandos de referencia
+
+```bash
+git cherry-pick HASH
+git rebase main
+git rebase -i HEAD~3
+```
+
+Evitar reescribir historiales compartidos sin coordinación.
+
+### Resultado oficial
+
+- Fecha: 16/12/2026.
+- Respuestas correctas: 10/10.
+- Puntuación: 100 %.
+- Mínimo de aprobación: 80 %.
+- Estado: Aprobado.
+- Evaluaciones acumuladas: 5/5.
+- Respuestas correctas acumuladas: 50/50.
+
+Módulo 04 finalizado: 8/8 clases (100 %).
+Progreso general: 52/64 clases (81,25 %).
+
+Próximo módulo: 05 — GitHub Actions.

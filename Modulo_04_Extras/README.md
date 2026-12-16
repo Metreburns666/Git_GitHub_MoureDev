@@ -2,10 +2,10 @@
 
 ## Progreso
 
-- Clases completadas: 7/8.
-- Progreso: 87,50 %.
-- Clases restantes: 1.
-- Estado: En curso.
+- Clases completadas: 8/8.
+- Progreso: 100 %.
+- Clases restantes: 0.
+- Estado: Completado.
 
 ## Contenido
 
@@ -16,7 +16,7 @@
 - [Clase 49 — Ejemplo Gitflow](Clase_49_Ejemplo_Gitflow/README.md) — Completada.
 - [Clase 50 — "git cherry-pick" y "git rebase"](Clase_50_Git_Cherry_Pick_Y_Git_Rebase/README.md) — Completada.
 - [Clase 51 — GitHub Pages y Actions](Clase_51_GitHub_Pages_Y_Actions/README.md) — Completada.
-- Clase 52 — Test de conocimientos: Extra — Pendiente.
+- [Clase 52 — Test de conocimientos: Extra](Clase_52_Test_De_Conocimientos_Extra/README.md) — Aprobada (10/10).
 
 ## Objetivos
 
@@ -26,4 +26,14 @@
 - Aprender cherry-pick y rebase.
 - Introducir GitHub Pages y GitHub Actions.
 
-Próxima clase: 52 — Test de conocimientos: Extra.
+## Evaluación del módulo
+
+- Fecha: 16/12/2026.
+- Respuestas correctas: 10/10.
+- Puntuación: 100 %.
+- Mínimo de aprobación: 80 %.
+- Resultado: Aprobado.
+
+Módulo finalizado el 16/12/2026.
+
+Próxima clase: 53 — Módulo 05: GitHub Actions.
