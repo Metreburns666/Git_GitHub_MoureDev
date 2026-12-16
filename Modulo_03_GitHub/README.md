@@ -1,6 +1,6 @@
 # Módulo 03 — GitHub
 
-Progreso: 15/19 (78,95 %).
+Progreso: 16/19 (84,21 %).
 
 Estado: En curso.
 
@@ -30,6 +30,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 - [Clase 40 — Pull Request (PR) en GitHub](Clase_40_Pull_Request_En_GitHub/README.md) — Completada
 
+- [Clase 41 — Ejercicio práctico Git y GitHub](Clase_41_Ejercicio_Practico_Git_Y_GitHub/README.md) — Completada
+
 ## Recursos
 
 - [GitHub](https://github.com/)
@@ -38,8 +40,8 @@ gestionar proyectos y colaborar con otros desarrolladores.
 
 ## Progreso del módulo
 
-- Clases completadas: 15/19.
-- Clases restantes: 4.
-- Progreso: 78,95 %.
+- Clases completadas: 16/19.
+- Clases restantes: 3.
+- Progreso: 84,21 %.
 
-Próxima clase: 41 — Ejercicio práctico Git y GitHub.
+Próxima clase: 42 — Resolución de conflictos en GitHub.

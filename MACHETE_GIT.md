@@ -1073,3 +1073,19 @@ git push -u origin contribution/hello
 ```
 
 Práctica: PR #5399 creada mediante GitHub web, commit 73758c15, una inserción en hello.md, sin conflictos al abrirla. Integración pendiente. main del Fork conserva su práctica anterior.
+
+## Clase 41 — Ejercicio práctico Git y GitHub
+
+Flujo: Fork → clone → branch → modificación → add → commit → push → PR → revisión y merge por los mantenedores.
+
+- Fork: copia remota propia; clone: copia local con historial.
+- Branch: aísla la propuesta; commit: registra cambios; push: los publica.
+- PR: propone integrar cambios en el original, no los integra automáticamente.
+- Revisar estado y diff antes de duplicar o modificar una contribución.
+
+```bash
+gh pr view 5399 --repo mouredev/hello-git --json state,reviewDecision,mergeable,commits,files
+gh pr diff 5399 --repo mouredev/hello-git
+```
+
+Práctica verificada: PR #5399, commit 73758c15, OPEN, MERGEABLE, una inserción en hello.md y ninguna eliminación. Revisión e integración pendientes. Ejercicio ya realizado entre las clases 38 y 40; no se duplicó.
