@@ -2006,3 +2006,71 @@ Sin creación ni ejecución de workflows propios.
 
 Progreso del módulo: 4/7 clases (57,14 %).
 Progreso general: 56/64 clases (87,50 %).
+
+---
+
+## Clase 57 — Uso de "actions"
+
+### Actions reutilizables
+
+| Action | Función |
+|---|---|
+| actions/checkout | Obtener el código del repositorio. |
+| actions/setup-python | Configurar el entorno Python. |
+| stefanzweifel/git-auto-commit-action | Commit y push automáticos. |
+
+### Sintaxis de referencia
+
+```yaml
+steps:
+  - uses: actions/checkout@v7
+
+  - uses: actions/setup-python@v7
+    with:
+      python-version: '3.14'
+
+  - run: python stats.py
+
+  - uses: stefanzweifel/git-auto-commit-action@v7
+    with:
+      commit_message: "Actualizar estadísticas"
+```
+
+Ejemplo conceptual que requiere un script stats.py
+y permisos de escritura para el commit automático.
+
+### Permisos
+
+```yaml
+permissions:
+  contents: write
+```
+
+Conceder únicamente los permisos necesarios.
+
+### Flujo de utilización
+
+Evento → Runner → Checkout → Setup Python →
+Ejecución del script → Commit automático.
+
+### Buenas prácticas
+
+- Consultar la documentación de cada action.
+- Revisar autor, mantenimiento y permisos.
+- Utilizar referencias de versiones confiables.
+- Fijar SHA completo para mayor reproducibilidad.
+- Revisar los logs del workflow.
+
+### Recursos
+
+- [Actions de GitHub](https://github.com/actions)
+- [Marketplace](https://github.com/marketplace?type=actions)
+- [Checkout](https://github.com/actions/checkout)
+- [Setup Python](https://github.com/actions/setup-python)
+- [Auto Commit](https://github.com/stefanzweifel/git-auto-commit-action)
+
+Clase teórica y demostrativa completada el 16/12/2026.
+Sin ejecución de workflows propios.
+
+Progreso del módulo: 5/7 clases (71,43 %).
+Progreso general: 57/64 clases (89,06 %).
