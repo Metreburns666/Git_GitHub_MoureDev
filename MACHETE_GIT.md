@@ -1907,3 +1907,59 @@ Clase teórica completada el 16/12/2026.
 Sin ejecución de workflows propios.
 
 Progreso general: 54/64 clases (84,38 %).
+
+---
+
+## Clase 55 — Documentación GitHub Actions
+
+### Implementación básica
+
+Los workflows se almacenan en `.github/workflows/`
+mediante archivos `.yml` o `.yaml`.
+
+```yaml
+name: GitHub Actions Demo
+
+on: [push]
+
+jobs:
+  ejemplo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mostrar mensaje
+        run: echo "Hola GitHub Actions"
+```
+
+Ejemplo conceptual no ejecutado durante la clase.
+
+### Sintaxis de referencia
+
+| Elemento | Función |
+|---|---|
+| name | Nombre del workflow. |
+| on | Evento desencadenante. |
+| jobs | Trabajos del workflow. |
+| runs-on | Entorno de ejecución del job. |
+| steps | Pasos del job. |
+| run | Ejecuta comandos. |
+| uses | Utiliza una action reutilizable. |
+
+### Proceso de implementación
+
+1. Crear el archivo YAML en `.github/workflows/`.
+2. Configurar eventos, jobs, runners y steps.
+3. Publicar los cambios en GitHub.
+4. Consultar las ejecuciones desde Actions.
+5. Revisar resultados y registros de ejecución.
+
+### Documentación de referencia
+
+- [Documentación oficial](https://docs.github.com/es/actions)
+- [Inicio rápido](https://docs.github.com/es/actions/writing-workflows/quickstart)
+- [Workflow de estadísticas de MoureDev](https://github.com/mouredev/roadmap-retos-programacion/blob/main/.github/workflows/stats.yml)
+
+Clase teórica y demostrativa completada el 16/12/2026.
+Sin ejecución de workflows propios.
+
+Progreso del módulo: 3/7 clases (42,86 %).
+Progreso general: 55/64 clases (85,94 %).
