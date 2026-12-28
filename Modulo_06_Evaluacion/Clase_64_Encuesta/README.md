@@ -1,5 +1,9 @@
-# Clase 64 — Encuesta
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 64 — Encuesta">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Valorar la experiencia formativa y proporcionar feedback sobre el curso. La encuesta constituye una actividad de cierre y no una evaluación técnica de Git o GitHub.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Valorar la experiencia formativa y proporcionar feedback
@@ -7,6 +11,7 @@ sobre el curso.
 
 La encuesta constituye una actividad de cierre y no una
 evaluación técnica de Git o GitHub.
+-->
 
 ## Certificación
 

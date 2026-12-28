@@ -1,15 +1,20 @@
-# Clase 20 — Git merge
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 20 — Git merge">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material: Descripción oficial y videoclase de MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a fusionar ramas mediante git merge para integrar los cambios realizados de forma independiente y combinar sus historiales.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a fusionar ramas mediante git merge para integrar
 los cambios realizados de forma independiente y combinar
 sus historiales.
+-->
 
 ## Comando oficial
 

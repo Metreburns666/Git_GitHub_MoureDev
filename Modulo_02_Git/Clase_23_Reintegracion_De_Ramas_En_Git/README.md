@@ -1,15 +1,20 @@
-# Clase 23 — Reintegración de ramas en Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 23 — Reintegración de ramas en Git">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material oficial: descripción y vídeo de MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a reintegrar los cambios desarrollados en una rama dentro de otra para incorporar funcionalidades, correcciones de errores y mejoras de manera segura y organizada.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a reintegrar los cambios desarrollados en una rama
 dentro de otra para incorporar funcionalidades, correcciones
 de errores y mejoras de manera segura y organizada.
+-->
 
 ## Comandos oficiales
 

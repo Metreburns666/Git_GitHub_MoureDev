@@ -1,4 +1,6 @@
-# Clase 13 — Test de conocimientos: Git (parte 1)
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 13 — Test de conocimientos: Git (parte 1)">
+
+<img src="./descripcion-1.svg" width="100%" alt="Primera evaluación de los fundamentos de Git y del trabajo con repositorios locales.">
 
 ## Información general
 

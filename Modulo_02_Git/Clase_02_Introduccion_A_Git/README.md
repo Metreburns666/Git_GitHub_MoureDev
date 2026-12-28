@@ -1,4 +1,6 @@
-# Clase 02 — Introducción a Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 02 — Introducción a Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Git permite llevar un historial distribuido de los cambios y trabajar en ramas independientes.">
 
 ## Registro de aprendizaje
 

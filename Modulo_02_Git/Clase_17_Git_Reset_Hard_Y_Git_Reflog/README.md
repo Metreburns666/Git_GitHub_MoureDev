@@ -1,14 +1,19 @@
-# Clase 17 — Git reset --hard y Git reflog
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 17 — Git reset --hard y Git reflog">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material adjunto: No disponible.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a retroceder en el historial de commits de una rama y recuperar commits anteriores mediante git reflog.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a retroceder en el historial de commits de una
 rama y recuperar commits anteriores mediante git reflog.
+-->
 
 ## Comandos oficiales
 

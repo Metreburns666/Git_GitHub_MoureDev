@@ -1,14 +1,19 @@
-# Clase 16 — Desplazamiento en una rama
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 16 — Desplazamiento en una rama">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material adjunto: No disponible.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender el control de versiones y desplazarse entre diferentes commits sin modificar el historial existente.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender el control de versiones y desplazarse entre
 diferentes commits sin modificar el historial existente.
+-->
 
 ## Comandos oficiales
 

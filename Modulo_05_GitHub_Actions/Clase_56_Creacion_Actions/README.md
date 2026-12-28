@@ -1,4 +1,4 @@
-# Clase 56 — Creación de "actions"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 56 — Creación de &quot;actions&quot;">
 
 ## Información
 
@@ -7,10 +7,15 @@
 - Estado: Completada.
 - Modalidad: Teórica y demostrativa.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender el flujo básico de creación de un workflow mediante GitHub Actions y analizar una automatización real.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender el flujo básico de creación de un workflow
 mediante GitHub Actions y analizar una automatización real.
+-->
 
 ## Creación de un workflow
 

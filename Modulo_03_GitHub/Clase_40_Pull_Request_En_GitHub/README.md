@@ -1,12 +1,17 @@
-# Clase 40 — Pull Request (PR) en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 40 — Pull Request (PR) en GitHub">
 
 Fecha: 16/12/2026. Estado: Completada.
 
+<a name="conceptos"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Conceptos · Una Pull Request (PR) propone integrar cambios de una rama en otra. Permite revisar commits, diferencias, comentarios y comprobaciones antes del merge. La rama base es el destino; la rama head contiene la propuesta. Un push publica commits, pero no crea por sí mismo una PR ni modifica el repositorio original. Una Issue registra errores, tareas o propuestas. Una PR presenta cambios concretos. Una descripción con Closes #25 puede cerrar la Issue correspondiente cuando la PR se integra en la rama predeterminada.">
+
+<!-- Fuente de la tarjeta
 ## Conceptos
 
 Una Pull Request (PR) propone integrar cambios de una rama en otra. Permite revisar commits, diferencias, comentarios y comprobaciones antes del merge. La rama base es el destino; la rama head contiene la propuesta. Un push publica commits, pero no crea por sí mismo una PR ni modifica el repositorio original.
 
 Una Issue registra errores, tareas o propuestas. Una PR presenta cambios concretos. Una descripción con `Closes #25` puede cerrar la Issue correspondiente cuando la PR se integra en la rama predeterminada.
+-->
 
 La revisión de código (Code Review) permite comentar cambios, aprobarlos o solicitar modificaciones. Una PR puede estar abierta, cerrada sin integración o integrada (merged). No tener conflictos no equivale a tener aprobación ni permisos de merge. Los mantenedores deciden la integración según los permisos y reglas del proyecto.
 

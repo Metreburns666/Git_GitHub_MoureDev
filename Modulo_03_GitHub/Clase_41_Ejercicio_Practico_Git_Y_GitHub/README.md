@@ -1,10 +1,15 @@
-# Clase 41 — Ejercicio práctico Git y GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 41 — Ejercicio práctico Git y GitHub">
 
 Fecha: 16/12/2026. Estado: Completada.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Proponer una contribución real al repositorio mouredev/hello-git añadiendo el usuario de GitHub al final de hello.md mediante una Pull Request.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Proponer una contribución real al repositorio mouredev/hello-git añadiendo el usuario de GitHub al final de hello.md mediante una Pull Request.
+-->
 
 ## Flujo colaborativo
 

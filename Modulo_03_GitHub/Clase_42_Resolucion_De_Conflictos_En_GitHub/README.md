@@ -1,14 +1,19 @@
-# Clase 42 — Resolución de conflictos en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 42 — Resolución de conflictos en GitHub">
 
 - Módulo: 03 — GitHub.
 - Fecha: 16/12/2026.
 - Estado: Completada.
 - Modalidad: Teórica y práctica.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender cómo aparecen los conflictos de fusión en Pull Requests y aprender a resolverlos mediante el editor web de GitHub.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender cómo aparecen los conflictos de fusión en Pull Requests
 y aprender a resolverlos mediante el editor web de GitHub.
+-->
 
 ## Colaboración y Pull Requests
 

@@ -1,4 +1,4 @@
-# Clase 58 — Ejecución "actions"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 58 — Ejecución &quot;actions&quot;">
 
 ## Información
 
@@ -9,9 +9,14 @@
 - Plataforma: MoureDev Campus.
 - Modalidad: Teórica y demostrativa.
 
+<a name="descripción-oficial"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Descripción oficial · Flujo de ejecución básico de una GitHub &quot;action&quot;.">
+
+<!-- Fuente de la tarjeta
 ## Descripción oficial
 
 Flujo de ejecución básico de una GitHub "action".
+-->
 
 ## Objetivos
 

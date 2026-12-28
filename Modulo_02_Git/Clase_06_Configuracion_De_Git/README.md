@@ -1,4 +1,6 @@
-# Clase 06 — Configuración de Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 06 — Configuración de Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Configuración de Git para identificar al autor de los commits y preparar el entorno de trabajo.">
 
 ## Registro de aprendizaje
 

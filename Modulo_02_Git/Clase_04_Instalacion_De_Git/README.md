@@ -1,4 +1,6 @@
-# Clase 04 — Instalación de Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 04 — Instalación de Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Preparación del entorno de trabajo e instalación de Git para utilizarlo desde la terminal.">
 
 ## Registro de aprendizaje
 

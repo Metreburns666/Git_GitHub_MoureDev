@@ -1,4 +1,6 @@
-# Clase 31 — Repositorio proyecto
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 31 — Repositorio proyecto">
+
+<img src="./descripcion-1.svg" width="100%" alt="Organización de un proyecto en GitHub y conexión con el repositorio local.">
 
 - Módulo: 03 — GitHub.
 - Fecha: 15/12/2026.

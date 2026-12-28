@@ -1,15 +1,20 @@
-# Clase 19 — Git branch y Git switch
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 19 — Git branch y Git switch">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material descargable: No disponible.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a crear y gestionar ramas en Git para trabajar en diferentes flujos de desarrollo de manera independiente sin afectar la rama principal.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a crear y gestionar ramas en Git para trabajar
 en diferentes flujos de desarrollo de manera independiente
 sin afectar la rama principal.
+-->
 
 ## Comandos oficiales
 

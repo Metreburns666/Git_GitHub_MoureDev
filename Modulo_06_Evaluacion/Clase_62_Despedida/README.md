@@ -1,11 +1,16 @@
-# Clase 62 — Despedida
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 62 — Despedida">
 
+<a name="contenido"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Contenido · Cierre formativo del curso Git y GitHub desde cero. La clase aborda la finalización del recorrido académico, la certificación, el feedback y la continuidad del aprendizaje.">
+
+<!-- Fuente de la tarjeta
 ## Contenido
 
 Cierre formativo del curso Git y GitHub desde cero.
 
 La clase aborda la finalización del recorrido académico,
 la certificación, el feedback y la continuidad del aprendizaje.
+-->
 
 ## Próximos pasos personales
 

@@ -1,4 +1,6 @@
-# Clase 59 — Test de conocimientos: GitHub Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 59 — Test de conocimientos: GitHub Actions">
+
+<img src="./descripcion-1.svg" width="100%" alt="Evaluación de los conceptos de automatización estudiados en GitHub Actions.">
 
 ## Resultado oficial
 

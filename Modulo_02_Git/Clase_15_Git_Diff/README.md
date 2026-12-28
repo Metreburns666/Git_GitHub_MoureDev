@@ -1,14 +1,19 @@
-# Clase 15 — Git diff
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 15 — Git diff">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material adjunto: No disponible.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Consultar los cambios realizados en el código y comparar el contenido entre diferentes commits.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Consultar los cambios realizados en el código y comparar
 el contenido entre diferentes commits.
+-->
 
 ## Comandos oficiales
 

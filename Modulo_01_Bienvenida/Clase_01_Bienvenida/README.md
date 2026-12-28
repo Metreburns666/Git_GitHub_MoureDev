@@ -1,4 +1,6 @@
-# Clase 01 — Bienvenida
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 01 — Bienvenida">
+
+<img src="./descripcion-1.svg" width="100%" alt="Introducción a la metodología de estudio y a los recursos de práctica del curso.">
 
 ## Registro de aprendizaje
 

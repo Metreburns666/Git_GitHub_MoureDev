@@ -1,14 +1,19 @@
-# Clase 38 — "Fork" en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 38 — &quot;Fork&quot; en GitHub">
 
 - Fecha: 15/12/2026.
 - Módulo: 03 — GitHub.
 - Estado: Completada.
 - Práctica: Realizada y verificada.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender cómo trabajar sobre un repositorio ajeno sin disponer de permisos de escritura sobre el proyecto original.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender cómo trabajar sobre un repositorio ajeno sin disponer de
 permisos de escritura sobre el proyecto original.
+-->
 
 ## Conceptos
 

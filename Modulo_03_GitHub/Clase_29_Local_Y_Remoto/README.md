@@ -1,15 +1,20 @@
-# Clase 29 — Local y Remoto
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 29 — Local y Remoto">
 
 - Módulo: 03 — GitHub.
 - Fecha: 14/12/2026.
 - Estado: Completada.
 - Tipo: Teórica e introductoria.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender las diferencias entre trabajar con Git localmente y utilizar GitHub como plataforma remota para compartir, sincronizar y desarrollar proyectos de forma colaborativa.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender las diferencias entre trabajar con Git localmente
 y utilizar GitHub como plataforma remota para compartir,
 sincronizar y desarrollar proyectos de forma colaborativa.
+-->
 
 ## Contenido oficial
 

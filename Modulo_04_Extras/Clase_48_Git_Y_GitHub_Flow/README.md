@@ -1,4 +1,6 @@
-# Clase 48 — Git y GitHub "flow"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 48 — Git y GitHub &quot;flow&quot;">
+
+<img src="./descripcion-1.svg" width="100%" alt="Comparación de Gitflow y GitHub Flow para organizar ramas e integrar cambios.">
 
 - Módulo: 04 — Extras para Git y GitHub.
 - Fecha: 16/12/2026.

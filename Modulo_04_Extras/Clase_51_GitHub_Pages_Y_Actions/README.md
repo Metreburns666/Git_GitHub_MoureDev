@@ -1,4 +1,6 @@
-# Clase 51 — GitHub Pages y Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 51 — GitHub Pages y Actions">
+
+<img src="./descripcion-1.svg" width="100%" alt="GitHub Pages permite publicar sitios estáticos y GitHub Actions permite automatizar tareas del repositorio.">
 
 - Módulo: 04 — Extras para Git y GitHub.
 - Fecha: 16/12/2026.

@@ -1,4 +1,6 @@
-# Clase 55 — Documentación GitHub Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 55 — Documentación GitHub Actions">
+
+<img src="./descripcion-1.svg" width="100%" alt="Consulta de la documentación de GitHub Actions para interpretar la estructura de un flujo de trabajo.">
 
 ## Información
 

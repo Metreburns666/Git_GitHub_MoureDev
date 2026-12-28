@@ -1,15 +1,20 @@
-# Clase 18 — Git tag
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 18 — Git tag">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material descargable: No disponible.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a etiquetar puntos específicos del historial de Git para identificar versiones de una aplicación y otros cambios importantes.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a etiquetar puntos específicos del historial
 de Git para identificar versiones de una aplicación
 y otros cambios importantes.
+-->
 
 ## Comandos oficiales
 

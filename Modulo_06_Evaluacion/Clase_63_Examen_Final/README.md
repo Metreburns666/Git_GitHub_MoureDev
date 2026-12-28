@@ -1,4 +1,6 @@
-# Clase 63 — Examen final
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 63 — Examen final">
+
+<img src="./descripcion-1.svg" width="100%" alt="Evaluación final de los contenidos estudiados durante el curso de Git y GitHub.">
 
 ## Resultado oficial
 

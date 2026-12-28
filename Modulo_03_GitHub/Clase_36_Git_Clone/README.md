@@ -1,14 +1,19 @@
-# Clase 36 — "git clone"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 36 — &quot;git clone&quot;">
 
 - Módulo: 03 — GitHub.
 - Fecha: 15/12/2026.
 - Estado: Completada.
 - Plataforma: MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a clonar repositorios remotos mediante Git, conservando su historial y configuración remota.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a clonar repositorios remotos mediante Git,
 conservando su historial y configuración remota.
+-->
 
 ## ¿Qué es git clone?
 

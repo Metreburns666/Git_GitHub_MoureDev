@@ -1,9 +1,14 @@
-# Clase 61 — Buenas prácticas
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 61 — Buenas prácticas">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Adoptar hábitos profesionales para mantener repositorios organizados, comprensibles y adecuados para la colaboración.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Adoptar hábitos profesionales para mantener repositorios
 organizados, comprensibles y adecuados para la colaboración.
+-->
 
 ## Buenas prácticas en Git
 

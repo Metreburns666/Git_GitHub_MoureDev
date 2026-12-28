@@ -1,4 +1,4 @@
-# Clase 25 — Test de conocimientos: Git (parte 2)
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 25 — Test de conocimientos: Git (parte 2)">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
@@ -6,10 +6,15 @@
 - Plataforma: MoureDev Campus.
 - Tipo: Test oficial de conocimientos.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Evaluar los conocimientos adquiridos durante la segunda parte del módulo de Git.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Evaluar los conocimientos adquiridos durante la segunda
 parte del módulo de Git.
+-->
 
 ## Resultado oficial
 

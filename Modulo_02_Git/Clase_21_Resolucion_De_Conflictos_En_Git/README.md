@@ -1,14 +1,19 @@
-# Clase 21 — Resolución de conflictos en Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 21 — Resolución de conflictos en Git">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 - Material: descripción oficial de MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender cómo se producen los conflictos durante la fusión de ramas, identificarlos y resolverlos correctamente.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender cómo se producen los conflictos durante la
 fusión de ramas, identificarlos y resolverlos correctamente.
+-->
 
 ## Conceptos estudiados
 

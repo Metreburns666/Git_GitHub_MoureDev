@@ -1,4 +1,6 @@
-# Clase 03 — Historia de Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 03 — Historia de Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Origen de Git y evolución de las herramientas de control de versiones.">
 
 ## Registro de aprendizaje
 

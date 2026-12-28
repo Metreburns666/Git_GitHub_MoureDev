@@ -1,4 +1,6 @@
-# Clase 49 — Ejemplo Gitflow
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 49 — Ejemplo Gitflow">
+
+<img src="./descripcion-1.svg" width="100%" alt="Aplicación práctica de Gitflow para organizar el desarrollo y las versiones de un proyecto.">
 
 ## Información
 

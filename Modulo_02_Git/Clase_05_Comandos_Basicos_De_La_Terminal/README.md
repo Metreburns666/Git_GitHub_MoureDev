@@ -1,4 +1,6 @@
-# Clase 05 — Comandos básicos de la terminal
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 05 — Comandos básicos de la terminal">
+
+<img src="./descripcion-1.svg" width="100%" alt="Comandos de terminal para ubicarse en el sistema de archivos y trabajar con directorios y archivos.">
 
 ## Registro de aprendizaje
 

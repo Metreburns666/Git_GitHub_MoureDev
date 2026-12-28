@@ -1,4 +1,4 @@
-# Clase 34 — Test de conocimientos: GitHub (parte 1)
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 34 — Test de conocimientos: GitHub (parte 1)">
 
 ## Información general
 
@@ -8,11 +8,16 @@
 - Estado: Completada.
 - Plataforma: MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Evaluar los conocimientos adquiridos durante las clases 26 a 33: GitHub, repositorios locales y remotos, autenticación SSH, configuración de remotos y publicación de commits.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Evaluar los conocimientos adquiridos durante las clases 26 a 33:
 GitHub, repositorios locales y remotos, autenticación SSH,
 configuración de remotos y publicación de commits.
+-->
 
 ## Resultado oficial
 

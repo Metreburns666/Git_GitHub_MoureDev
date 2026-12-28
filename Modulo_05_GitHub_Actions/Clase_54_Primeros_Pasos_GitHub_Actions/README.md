@@ -1,4 +1,6 @@
-# Clase 54 — Primeros pasos GitHub Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 54 — Primeros pasos GitHub Actions">
+
+<img src="./descripcion-1.svg" width="100%" alt="Primer acercamiento a los flujos de trabajo y a la ejecución de tareas con GitHub Actions.">
 
 ## Información
 

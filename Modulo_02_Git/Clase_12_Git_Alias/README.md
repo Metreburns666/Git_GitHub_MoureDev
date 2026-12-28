@@ -1,4 +1,4 @@
-# Clase 12 — Git alias
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 12 — Git alias">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
@@ -6,10 +6,15 @@
 - Duración del video: 1 minuto y 34 segundos.
 - Archivos adjuntos: ninguno.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a crear alias personalizados para simplificar comandos de Git utilizados frecuentemente.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a crear alias personalizados para simplificar
 comandos de Git utilizados frecuentemente.
+-->
 
 ## Comandos oficiales
 

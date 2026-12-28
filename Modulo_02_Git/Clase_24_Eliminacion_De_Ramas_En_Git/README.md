@@ -1,14 +1,19 @@
-# Clase 24 — Eliminación de ramas en Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 24 — Eliminación de ramas en Git">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Estado: Completada.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a eliminar ramas que ya han sido reintegradas y comprender cómo recuperar sus commits y recrear una rama si fuera necesario.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a eliminar ramas que ya han sido reintegradas
 y comprender cómo recuperar sus commits y recrear
 una rama si fuera necesario.
+-->
 
 ## Comandos oficiales
 

@@ -1,4 +1,4 @@
-# Clase 57 — Uso de "actions"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 57 — Uso de &quot;actions&quot;">
 
 ## Información
 
@@ -9,10 +9,15 @@
 - Estado: Completada.
 - Modalidad: Teórica y demostrativa.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender el flujo básico de utilización de una GitHub Action dentro de un workflow.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender el flujo básico de utilización de una GitHub
 Action dentro de un workflow.
+-->
 
 ## Qué es una action
 

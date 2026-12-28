@@ -1,4 +1,6 @@
-# Clase 44 — Test de conocimientos: GitHub (parte 2)
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 44 — Test de conocimientos: GitHub (parte 2)">
+
+<img src="./descripcion-1.svg" width="100%" alt="Segunda evaluación sobre GitHub y el trabajo colaborativo con repositorios remotos.">
 
 ## Resultado oficial
 

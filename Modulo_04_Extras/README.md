@@ -1,4 +1,6 @@
-# Módulo 04 — Extras para Git y GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 04 — Extras para Git y GitHub">
+
+<img src="./descripcion-1.svg" width="100%" alt="Herramientas y flujos de trabajo para organizar cambios, colaborar en proyectos y mantener el historial.">
 
 ## Progreso
 

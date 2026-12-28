@@ -1,4 +1,4 @@
-# Clase 45 — Markdown en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 45 — Markdown en GitHub">
 
 ## Información
 
@@ -7,6 +7,10 @@
 - Estado: Completada.
 - Tipo: Teórica.
 
+<a name="qué-es-markdown"></a>
+<img src="./descripcion-1.svg" width="100%" alt="¿Qué es Markdown? · Markdown es un lenguaje de marcado ligero creado por John Gruber en 2004. Permite estructurar y dar formato a documentos escritos en texto plano. Su extensión habitual es .md. No es un lenguaje de programación: describe la estructura y presentación de la información.">
+
+<!-- Fuente de la tarjeta
 ## ¿Qué es Markdown?
 
 Markdown es un lenguaje de marcado ligero creado por
@@ -17,6 +21,7 @@ Su extensión habitual es `.md`.
 
 No es un lenguaje de programación: describe la estructura
 y presentación de la información.
+-->
 
 ## GitHub Flavored Markdown
 

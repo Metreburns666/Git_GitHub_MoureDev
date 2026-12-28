@@ -1,4 +1,6 @@
-# Clase 10 — git log y git status
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 10 — git log y git status">
+
+<img src="./descripcion-1.svg" width="100%" alt="git log muestra el historial de commits. git status permite revisar la rama actual y los cambios pendientes.">
 
 ## Información general
 

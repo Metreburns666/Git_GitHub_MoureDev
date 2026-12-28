@@ -1,14 +1,19 @@
-# Clase 53 — Introducción a GitHub Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 53 — Introducción a GitHub Actions">
 
 - Módulo: 05 — GitHub Actions.
 - Fecha: 16/12/2026.
 - Estado: Completada.
 - Modalidad: Introducción teórica y análisis de un ejemplo real.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender qué es GitHub Actions, su importancia en el desarrollo de software y cómo permite automatizar tareas dentro de un repositorio.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender qué es GitHub Actions, su importancia en el desarrollo
 de software y cómo permite automatizar tareas dentro de un repositorio.
+-->
 
 ## ¿Qué es GitHub Actions?
 

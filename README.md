@@ -1,6 +1,10 @@
-# Git y GitHub desde cero — MoureDev Campus
+# <img src="./cabecera-curso.svg" width="100%" alt="Git y GitHub desde cero — MoureDev Campus">
 
+<img src="./descripcion-1.svg" width="100%" alt="Presentación · Documentación personal de Lucas Metrebian. Profesor: Brais Moure.">
+
+<!-- Fuente de la tarjeta
 Documentación personal de Lucas Metrebian. Profesor: Brais Moure.
+-->
 
 - Inicio: 10/12/2026.
 - Finalización: 16/12/2026.

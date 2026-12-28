@@ -1,4 +1,6 @@
-# Clase 08 — Ramas en Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 08 — Ramas en Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Las ramas permiten desarrollar cambios de forma independiente antes de integrarlos.">
 
 ## Registro de aprendizaje
 

@@ -1,4 +1,4 @@
-# Clase 30 — Autenticación SSH en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 30 — Autenticación SSH en GitHub">
 
 - Módulo: 03 — GitHub.
 - Fecha: 15/12/2026.
@@ -18,6 +18,10 @@
 - Comprobar la autenticación SSH.
 - Conservar la configuración HTTPS existente.
 
+<a name="1-qué-es-ssh"></a>
+<img src="./descripcion-1.svg" width="100%" alt="1. ¿Qué es SSH? · SSH significa Secure Shell. Es un protocolo que permite establecer comunicaciones cifradas y autenticadas entre equipos. GitHub permite utilizar SSH para autenticar operaciones de Git realizadas sobre repositorios remotos. SSH no reemplaza a Git ni a GitHub. Constituye un mecanismo alternativo de conexión y autenticación.">
+
+<!-- Fuente de la tarjeta
 ## 1. ¿Qué es SSH?
 
 SSH significa Secure Shell.
@@ -30,6 +34,7 @@ de Git realizadas sobre repositorios remotos.
 
 SSH no reemplaza a Git ni a GitHub. Constituye un
 mecanismo alternativo de conexión y autenticación.
+-->
 
 ## 2. HTTPS y SSH
 

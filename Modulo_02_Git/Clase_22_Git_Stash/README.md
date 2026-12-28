@@ -1,15 +1,20 @@
-# Clase 22 — Git stash
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 22 — Git stash">
 
 - Módulo: 02 — Git.
 - Fecha: 11/12/2026.
 - Duración: 4:42.
 - Estado: Completada.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Guardar temporalmente modificaciones sin necesidad de realizar un commit, permitiendo cambiar de rama y recuperar posteriormente el trabajo pendiente.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Guardar temporalmente modificaciones sin necesidad de realizar
 un commit, permitiendo cambiar de rama y recuperar posteriormente
 el trabajo pendiente.
+-->
 
 ## Comandos oficiales
 

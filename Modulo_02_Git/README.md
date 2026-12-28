@@ -1,4 +1,6 @@
-# Módulo 02 — Git
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 02 — Git">
+
+<img src="./descripcion-1.svg" width="100%" alt="Seguimiento del trabajo local con Git, desde la configuración inicial hasta el manejo de ramas y del historial.">
 
 Progreso: 24/24 (100 %).
 

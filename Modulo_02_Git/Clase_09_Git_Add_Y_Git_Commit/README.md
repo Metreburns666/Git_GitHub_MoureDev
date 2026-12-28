@@ -1,4 +1,6 @@
-# Clase 09 — git add y git commit
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 09 — git add y git commit">
+
+<img src="./descripcion-1.svg" width="100%" alt="git add prepara los cambios seleccionados. git commit registra esa selección en el historial.">
 
 ## Registro de aprendizaje
 

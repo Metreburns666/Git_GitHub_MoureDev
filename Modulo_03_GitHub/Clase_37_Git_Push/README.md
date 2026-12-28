@@ -1,4 +1,6 @@
-# Clase 37 — "git push"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 37 — &quot;git push&quot;">
+
+<img src="./descripcion-1.svg" width="100%" alt="Publicación de commits locales en una rama del repositorio remoto mediante git push.">
 
 Fecha: 15/12/2026. Estado: Completada.
 

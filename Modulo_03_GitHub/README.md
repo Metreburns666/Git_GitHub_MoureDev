@@ -1,4 +1,4 @@
-# Módulo 03 — GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 03 — GitHub">
 
 Progreso: 19/19 (100 %).
 
@@ -8,10 +8,15 @@ Fecha de inicio: 14/12/2026.
 
 Fecha de finalización: 16/12/2026.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a utilizar GitHub para alojar repositorios, gestionar proyectos y colaborar con otros desarrolladores.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a utilizar GitHub para alojar repositorios,
 gestionar proyectos y colaborar con otros desarrolladores.
+-->
 
 ## Clases
 

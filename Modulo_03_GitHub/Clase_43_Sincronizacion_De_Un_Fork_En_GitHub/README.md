@@ -1,4 +1,4 @@
-# Clase 43 — Sincronización de un Fork en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 43 — Sincronización de un Fork en GitHub">
 
 - Módulo: 03 — GitHub.
 - Fecha: 16/12/2026.
@@ -6,11 +6,16 @@
 - Profesor: Brais Moure.
 - Plataforma: MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a mantener actualizado un Fork respecto al repositorio original, tanto desde GitHub como desde la terminal, conservando los cambios propios y las contribuciones existentes.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a mantener actualizado un Fork respecto al repositorio
 original, tanto desde GitHub como desde la terminal, conservando
 los cambios propios y las contribuciones existentes.
+-->
 
 ## 1. Por qué sincronizar un Fork
 

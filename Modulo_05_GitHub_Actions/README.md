@@ -1,4 +1,6 @@
-# Módulo 05 — GitHub Actions
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 05 — GitHub Actions">
+
+<img src="./descripcion-1.svg" width="100%" alt="Automatización de tareas del repositorio mediante flujos de trabajo de GitHub Actions.">
 
 ## Progreso
 

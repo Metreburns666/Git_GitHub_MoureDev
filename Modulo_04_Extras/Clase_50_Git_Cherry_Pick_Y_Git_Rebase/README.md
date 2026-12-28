@@ -1,4 +1,6 @@
-# Clase 50 — git cherry-pick y git rebase
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 50 — git cherry-pick y git rebase">
+
+<img src="./descripcion-1.svg" width="100%" alt="git cherry-pick permite aplicar un commit concreto. git rebase permite reconstruir una serie de commits sobre otra base.">
 
 ## Información general
 

@@ -1,4 +1,6 @@
-# Clase 47 — Herramientas gráficas (GUI) para Git y GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 47 — Herramientas gráficas (GUI) para Git y GitHub">
+
+<img src="./descripcion-1.svg" width="100%" alt="Exploración de interfaces gráficas para consultar el historial y gestionar cambios en Git.">
 
 - Módulo: 04 — Extras para Git y GitHub.
 - Fecha: 16/12/2026.

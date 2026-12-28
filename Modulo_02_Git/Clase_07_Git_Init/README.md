@@ -1,4 +1,6 @@
-# Clase 07 — git init
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 07 — git init">
+
+<img src="./descripcion-1.svg" width="100%" alt="Inicialización de un repositorio local con git init y reconocimiento del directorio .git.">
 
 ## Registro de aprendizaje
 

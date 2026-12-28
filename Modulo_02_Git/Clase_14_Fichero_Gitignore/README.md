@@ -1,12 +1,17 @@
-# Clase 14 — Fichero .gitignore
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 14 — Fichero .gitignore">
 
 - Fecha: 11/12/2026.
 - Módulo: 02 — Git.
 - Estado: Completada.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a excluir archivos y directorios del seguimiento de Git mediante el fichero .gitignore.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a excluir archivos y directorios del seguimiento de Git mediante el fichero .gitignore.
+-->
 
 ## Conceptos estudiados
 

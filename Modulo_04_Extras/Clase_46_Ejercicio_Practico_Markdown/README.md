@@ -1,14 +1,19 @@
-# Clase 46 — Ejercicio práctico Markdown
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 46 — Ejercicio práctico Markdown">
 
 - Módulo: 04 — Extras.
 - Fecha: 16/12/2026.
 - Estado: Completada mediante revisión del material.
 - Tipo: Ejercicio práctico.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Consolidar la sintaxis de Markdown mediante ejemplos de formato, organización de contenidos y documentación técnica.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Consolidar la sintaxis de Markdown mediante ejemplos de
 formato, organización de contenidos y documentación técnica.
+-->
 
 ## Material oficial
 

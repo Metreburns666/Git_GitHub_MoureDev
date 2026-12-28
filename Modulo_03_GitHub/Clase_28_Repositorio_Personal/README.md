@@ -1,9 +1,14 @@
-# Clase 28 — Repositorio personal
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 28 — Repositorio personal">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender cómo personalizar el perfil de GitHub mediante un repositorio especial y un archivo README.md.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender cómo personalizar el perfil de GitHub mediante
 un repositorio especial y un archivo README.md.
+-->
 
 ## Contenido oficial
 

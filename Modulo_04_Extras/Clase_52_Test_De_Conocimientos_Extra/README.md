@@ -1,4 +1,6 @@
-# Clase 52 — Test de conocimientos: Extra
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 52 — Test de conocimientos: Extra">
+
+<img src="./descripcion-1.svg" width="100%" alt="Evaluación de las herramientas y los flujos de trabajo del módulo de contenidos extra.">
 
 ## Información
 

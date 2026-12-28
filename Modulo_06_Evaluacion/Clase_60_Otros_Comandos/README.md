@@ -1,9 +1,14 @@
-# Clase 60 — Otros comandos
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 60 — Otros comandos">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Conocer herramientas adicionales de Git para investigar cambios, revertir modificaciones, consultar el historial y diagnosticar errores.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Conocer herramientas adicionales de Git para investigar cambios,
 revertir modificaciones, consultar el historial y diagnosticar errores.
+-->
 
 ## Comandos estudiados
 

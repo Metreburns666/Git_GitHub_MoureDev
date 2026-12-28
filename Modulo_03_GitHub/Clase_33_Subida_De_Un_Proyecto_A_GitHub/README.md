@@ -1,4 +1,4 @@
-# Clase 33 — Subida de un proyecto a GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 33 — Subida de un proyecto a GitHub">
 
 - Módulo: 03 — GitHub.
 - Fecha: 15/12/2026.
@@ -16,6 +16,10 @@
 - Identificar un rechazo de git push.
 - Diferenciar main, origin/main y la rama real del servidor.
 
+<a name="1-contenido-oficial"></a>
+<img src="./descripcion-1.svg" width="100%" alt="1. Contenido oficial · La descripción oficial destaca la importancia de mantener sincronizados los repositorios locales y remotos para reducir conflictos y conservar la coherencia del historial. Los comandos mencionados en la descripción son:">
+
+<!-- Fuente de la tarjeta
 ## 1. Contenido oficial
 
 La descripción oficial destaca la importancia de mantener
@@ -23,6 +27,7 @@ sincronizados los repositorios locales y remotos para
 reducir conflictos y conservar la coherencia del historial.
 
 Los comandos mencionados en la descripción son:
+-->
 
 | Comando | Función |
 |---|---|

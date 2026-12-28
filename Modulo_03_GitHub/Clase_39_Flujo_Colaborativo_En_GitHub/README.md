@@ -1,11 +1,16 @@
-# Clase 39 — Flujo colaborativo en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 39 — Flujo colaborativo en GitHub">
 
 Fecha de estudio: 15/12/2026.
 Verificación práctica y documentación: 16/12/2026.
 
+<a name="conceptos"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Conceptos · Un Fork permite trabajar sobre una copia remota de un proyecto sin permisos de escritura en el original. Antes de contribuir conviene incorporar las actualizaciones del proyecto original para reducir posibles conflictos.">
+
+<!-- Fuente de la tarjeta
 ## Conceptos
 
 Un Fork permite trabajar sobre una copia remota de un proyecto sin permisos de escritura en el original. Antes de contribuir conviene incorporar las actualizaciones del proyecto original para reducir posibles conflictos.
+-->
 
 - Ahead: commits exclusivos del Fork.
 - Behind: commits del original que el Fork no contiene.

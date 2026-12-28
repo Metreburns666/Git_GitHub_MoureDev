@@ -1,4 +1,4 @@
-# Clase 35 — "git fetch" y "git pull"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 35 — &quot;git fetch&quot; y &quot;git pull&quot;">
 
 - Fecha: 15/12/2026.
 - Módulo: 03 — GitHub.
@@ -6,12 +6,17 @@
 - Profesor: Brais Moure.
 - Plataforma: MoureDev Campus.
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Aprender a descargar e integrar los cambios realizados en un repositorio remoto, comprendiendo la diferencia entre actualizar las referencias remotas e incorporar los cambios en la rama local.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Aprender a descargar e integrar los cambios realizados
 en un repositorio remoto, comprendiendo la diferencia
 entre actualizar las referencias remotas e incorporar
 los cambios en la rama local.
+-->
 
 ## Comandos oficiales
 

@@ -1,4 +1,6 @@
-# Módulo 06 — Evaluación
+# <img src="./cabecera-curso.svg" width="100%" alt="Módulo 06 — Evaluación">
+
+<img src="./descripcion-1.svg" width="100%" alt="Cierre del curso, evaluación de conocimientos y registro de los resultados obtenidos.">
 
 ## Progreso
 

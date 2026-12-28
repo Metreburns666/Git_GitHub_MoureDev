@@ -1,4 +1,6 @@
-# Clase 11 — git checkout y git reset
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 11 — git checkout y git reset">
+
+<img src="./descripcion-1.svg" width="100%" alt="Práctica de navegación por el historial y revisión de los efectos de git checkout y git reset.">
 
 - Fecha: 11/12/2026.
 - Módulo: 02 — Git.

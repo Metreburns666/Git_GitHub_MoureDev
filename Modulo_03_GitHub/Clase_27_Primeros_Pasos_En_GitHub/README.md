@@ -1,9 +1,14 @@
-# Clase 27 — Primeros pasos en GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 27 — Primeros pasos en GitHub">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Familiarizarse con la interfaz de GitHub y entender cómo la visibilidad de un repositorio afecta el acceso al proyecto.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Familiarizarse con la interfaz de GitHub y entender cómo la
 visibilidad de un repositorio afecta el acceso al proyecto.
+-->
 
 ## Repositorios en GitHub
 

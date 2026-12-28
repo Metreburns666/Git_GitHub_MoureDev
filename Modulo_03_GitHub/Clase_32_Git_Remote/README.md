@@ -1,4 +1,6 @@
-# Clase 32 — "git remote"
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 32 — &quot;git remote&quot;">
+
+<img src="./descripcion-1.svg" width="100%" alt="Gestión de repositorios remotos y consulta de sus nombres y direcciones con git remote.">
 
 - Módulo: 03 — GitHub.
 - Fecha: 15/12/2026.

@@ -1,10 +1,15 @@
-# Clase 26 — Introducción a GitHub
+# <img src="./cabecera-curso.svg" width="100%" alt="Clase 26 — Introducción a GitHub">
 
+<a name="objetivo"></a>
+<img src="./descripcion-1.svg" width="100%" alt="Objetivo · Comprender qué es GitHub, su relación con Git y las ventajas de utilizar repositorios remotos para desarrollar proyectos individuales y colaborativos.">
+
+<!-- Fuente de la tarjeta
 ## Objetivo
 
 Comprender qué es GitHub, su relación con Git y las ventajas
 de utilizar repositorios remotos para desarrollar proyectos
 individuales y colaborativos.
+-->
 
 ## Git y GitHub
 
